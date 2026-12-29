@@ -1,0 +1,142 @@
+{
+  "source": "sixes-golf",
+  "tripId": "bandon-crew-2027",
+  "exportedAt": "2027-01-09T23:40:00Z",
+  "rounds": [
+    {
+      "round_id": "sixes-2027-01-09-bandon",
+      "updated_at": "2027-01-09T23:40:00Z",
+      "status": "final",
+      "date": "2027-01-09",
+      "course": "Bandon Dunes",
+      "tee": "Green",
+      "scoring": "stroke",
+      "useNet": true,
+      "formats": ["sixes", "skins"],
+      "players": [
+        {
+          "name": "Alex",
+          "ghin": "1002001",
+          "handicapIndex": 8.4,
+          "courseHandicap": 10,
+          "holes": [
+            { "hole": 1, "gross": 5, "par": 4, "strokeIndex": 13 },
+            { "hole": 2, "gross": 4, "par": 3, "strokeIndex": 15 },
+            { "hole": 3, "gross": 6, "par": 5, "strokeIndex": 3 },
+            { "hole": 4, "gross": 5, "par": 4, "strokeIndex": 5 },
+            { "hole": 5, "gross": 5, "par": 4, "strokeIndex": 1 },
+            { "hole": 6, "gross": 3, "par": 3, "strokeIndex": 17 },
+            { "hole": 7, "gross": 4, "par": 4, "strokeIndex": 7 },
+            { "hole": 8, "gross": 5, "par": 4, "strokeIndex": 11 },
+            { "hole": 9, "gross": 6, "par": 5, "strokeIndex": 9 },
+            { "hole": 10, "gross": 5, "par": 4, "strokeIndex": 8 },
+            { "hole": 11, "gross": 4, "par": 4, "strokeIndex": 2 },
+            { "hole": 12, "gross": 3, "par": 3, "strokeIndex": 18 },
+            { "hole": 13, "gross": 6, "par": 5, "strokeIndex": 6 },
+            { "hole": 14, "gross": 5, "par": 4, "strokeIndex": 16 },
+            { "hole": 15, "gross": 4, "par": 3, "strokeIndex": 14 },
+            { "hole": 16, "gross": 5, "par": 4, "strokeIndex": 10 },
+            { "hole": 17, "gross": 4, "par": 4, "strokeIndex": 12 },
+            { "hole": 18, "gross": 6, "par": 5, "strokeIndex": 4 }
+          ]
+        },
+        {
+          "name": "Jordan",
+          "ghin": "1002002",
+          "handicapIndex": 12.1,
+          "courseHandicap": 14,
+          "holes": [
+            { "hole": 1, "gross": 6, "par": 4, "strokeIndex": 13 },
+            { "hole": 2, "gross": 4, "par": 3, "strokeIndex": 15 },
+            { "hole": 3, "gross": 6, "par": 5, "strokeIndex": 3 },
+            { "hole": 4, "gross": 5, "par": 4, "strokeIndex": 5 },
+            { "hole": 5, "gross": 5, "par": 4, "strokeIndex": 1 },
+            { "hole": 6, "gross": 4, "par": 3, "strokeIndex": 17 },
+            { "hole": 7, "gross": 5, "par": 4, "strokeIndex": 7 },
+            { "hole": 8, "gross": 5, "par": 4, "strokeIndex": 11 },
+            { "hole": 9, "gross": 6, "par": 5, "strokeIndex": 9 },
+            { "hole": 10, "gross": 5, "par": 4, "strokeIndex": 8 },
+            { "hole": 11, "gross": 5, "par": 4, "strokeIndex": 2 },
+            { "hole": 12, "gross": 4, "par": 3, "strokeIndex": 18 },
+            { "hole": 13, "gross": 6, "par": 5, "strokeIndex": 6 },
+            { "hole": 14, "gross": 5, "par": 4, "strokeIndex": 16 },
+            { "hole": 15, "gross": 4, "par": 3, "strokeIndex": 14 },
+            { "hole": 16, "gross": 5, "par": 4, "strokeIndex": 10 },
+            { "hole": 17, "gross": 5, "par": 4, "strokeIndex": 12 },
+            { "hole": 18, "gross": 6, "par": 5, "strokeIndex": 4 }
+          ]
+        },
+        {
+          "name": "Sam",
+          "ghin": "1002003",
+          "handicapIndex": 4.6,
+          "courseHandicap": 6,
+          "holes": [
+            { "hole": 1, "gross": 4, "par": 4, "strokeIndex": 13 },
+            { "hole": 2, "gross": 3, "par": 3, "strokeIndex": 15 },
+            { "hole": 3, "gross": 5, "par": 5, "strokeIndex": 3 },
+            { "hole": 4, "gross": 4, "par": 4, "strokeIndex": 5 },
+            { "hole": 5, "gross": 4, "par": 4, "strokeIndex": 1 },
+            { "hole": 6, "gross": 3, "par": 3, "strokeIndex": 17 },
+            { "hole": 7, "gross": 4, "par": 4, "strokeIndex": 7 },
+            { "hole": 8, "gross": 4, "par": 4, "strokeIndex": 11 },
+            { "hole": 9, "gross": 5, "par": 5, "strokeIndex": 9 },
+            { "hole": 10, "gross": 4, "par": 4, "strokeIndex": 8 },
+            { "hole": 11, "gross": 4, "par": 4, "strokeIndex": 2 },
+            { "hole": 12, "gross": 3, "par": 3, "strokeIndex": 18 },
+            { "hole": 13, "gross": 5, "par": 5, "strokeIndex": 6 },
+            { "hole": 14, "gross": 4, "par": 4, "strokeIndex": 16 },
+            { "hole": 15, "gross": 3, "par": 3, "strokeIndex": 14 },
+            { "hole": 16, "gross": 4, "par": 4, "strokeIndex": 10 },
+            { "hole": 17, "gross": 4, "par": 4, "strokeIndex": 12 },
+            { "hole": 18, "gross": 5, "par": 5, "strokeIndex": 4 }
+          ]
+        },
+        {
+          "name": "Riley",
+          "ghin": "1002004",
+          "handicapIndex": 16.8,
+          "courseHandicap": 19,
+          "holes": [
+            { "hole": 1, "gross": 6, "par": 4, "strokeIndex": 13 },
+            { "hole": 2, "gross": 5, "par": 3, "strokeIndex": 15 },
+            { "hole": 3, "gross": 7, "par": 5, "strokeIndex": 3 },
+            { "hole": 4, "gross": 6, "par": 4, "strokeIndex": 5 },
+            { "hole": 5, "gross": 6, "par": 4, "strokeIndex": 1 },
+            { "hole": 6, "gross": 4, "par": 3, "strokeIndex": 17 },
+            { "hole": 7, "gross": 5, "par": 4, "strokeIndex": 7 },
+            { "hole": 8, "gross": 6, "par": 4, "strokeIndex": 11 },
+            { "hole": 9, "gross": 7, "par": 5, "strokeIndex": 9 },
+            { "hole": 10, "gross": 6, "par": 4, "strokeIndex": 8 },
+            { "hole": 11, "gross": 5, "par": 4, "strokeIndex": 2 },
+            { "hole": 12, "gross": 4, "par": 3, "strokeIndex": 18 },
+            { "hole": 13, "gross": 7, "par": 5, "strokeIndex": 6 },
+            { "hole": 14, "gross": 6, "par": 4, "strokeIndex": 16 },
+            { "hole": 15, "gross": 5, "par": 3, "strokeIndex": 14 },
+            { "hole": 16, "gross": 6, "par": 4, "strokeIndex": 10 },
+            { "hole": 17, "gross": 5, "par": 4, "strokeIndex": 12 },
+            { "hole": 18, "gross": 7, "par": 5, "strokeIndex": 4 }
+          ]
+        }
+      ],
+      "sixes": {
+        "rotation": [
+          { "holes": [1, 2, 3, 4, 5, 6], "teams": [["Alex", "Jordan"], ["Sam", "Riley"]] },
+          { "holes": [7, 8, 9, 10, 11, 12], "teams": [["Alex", "Sam"], ["Jordan", "Riley"]] },
+          { "holes": [13, 14, 15, 16, 17, 18], "teams": [["Alex", "Riley"], ["Jordan", "Sam"]] }
+        ]
+      },
+      "results": {
+        "games": [
+          { "format": "sixes", "summary": "Sam and Riley won the first six. The last two segments were split.", "winners": ["Sam", "Riley"] },
+          { "format": "skins", "summary": "Sam won four net skins.", "winners": ["Sam"] }
+        ],
+        "settlements": [
+          { "from": "Alex", "to": "Sam", "amount": 10, "currency": "USD" },
+          { "from": "Jordan", "to": "Sam", "amount": 10, "currency": "USD" },
+          { "from": "Riley", "to": "Sam", "amount": 5, "currency": "USD" }
+        ]
+      }
+    }
+  ]
+}

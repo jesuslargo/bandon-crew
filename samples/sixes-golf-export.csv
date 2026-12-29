@@ -1,0 +1,5 @@
+trip_id,round_id,updated_at,status,date,course,tee,scoring,use_net,format,player,ghin,handicap_index,course_handicap,hole,par,stroke_index,gross
+bandon-crew-2027,sixes-2027-01-11-trails,2027-01-11T22:05:00Z,in_progress,2027-01-11,bandon-trails,Green,stableford,true,sixes|skins,Alex,1002001,8.4,11,1,4,13,5
+bandon-crew-2027,sixes-2027-01-11-trails,2027-01-11T22:05:00Z,in_progress,2027-01-11,bandon-trails,Green,stableford,true,sixes|skins,Jordan,1002002,12.1,15,1,4,13,6
+bandon-crew-2027,sixes-2027-01-11-trails,2027-01-11T22:05:00Z,in_progress,2027-01-11,bandon-trails,Green,stableford,true,sixes|skins,Sam,1002003,4.6,6,1,4,13,4
+bandon-crew-2027,sixes-2027-01-11-trails,2027-01-11T22:05:00Z,in_progress,2027-01-11,bandon-trails,Green,stableford,true,sixes|skins,Riley,1002004,16.8,20,1,4,13,6

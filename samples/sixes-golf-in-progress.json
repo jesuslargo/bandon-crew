@@ -1,0 +1,82 @@
+{
+  "source": "sixes-golf",
+  "tripId": "bandon-crew-2027",
+  "exportedAt": "2027-01-10T18:40:00Z",
+  "rounds": [
+    {
+      "round_id": "sixes-2027-01-10-pacific",
+      "updated_at": "2027-01-10T18:40:00Z",
+      "status": "in_progress",
+      "date": "2027-01-10",
+      "course": "Pacific Dunes",
+      "tee": "Green",
+      "scoring": "stroke",
+      "useNet": true,
+      "formats": ["sixes"],
+      "players": [
+        {
+          "name": "Alex",
+          "ghin": "1002001",
+          "handicapIndex": 8.4,
+          "courseHandicap": 9,
+          "holes": [
+            { "hole": 1, "gross": 5, "par": 4, "strokeIndex": 9 },
+            { "hole": 2, "gross": 4, "par": 4, "strokeIndex": 11 },
+            { "hole": 3, "gross": 6, "par": 5, "strokeIndex": 7 },
+            { "hole": 4, "gross": 5, "par": 4, "strokeIndex": 3 },
+            { "hole": 5, "gross": 3, "par": 3, "strokeIndex": 17 },
+            { "hole": 6, "gross": 4, "par": 4, "strokeIndex": 13 },
+            { "hole": 7, "gross": null, "par": 4, "strokeIndex": 1 }
+          ]
+        },
+        {
+          "name": "Jordan",
+          "ghin": "1002002",
+          "handicapIndex": 12.1,
+          "courseHandicap": 13,
+          "holes": [
+            { "hole": 1, "gross": 5, "par": 4, "strokeIndex": 9 },
+            { "hole": 2, "gross": 5, "par": 4, "strokeIndex": 11 },
+            { "hole": 3, "gross": 6, "par": 5, "strokeIndex": 7 },
+            { "hole": 4, "gross": 6, "par": 4, "strokeIndex": 3 },
+            { "hole": 5, "gross": 4, "par": 3, "strokeIndex": 17 },
+            { "hole": 6, "gross": 5, "par": 4, "strokeIndex": 13 }
+          ]
+        },
+        {
+          "name": "Sam",
+          "ghin": "1002003",
+          "handicapIndex": 4.6,
+          "courseHandicap": 5,
+          "holes": [
+            { "hole": 1, "gross": 4, "par": 4, "strokeIndex": 9 },
+            { "hole": 2, "gross": 4, "par": 4, "strokeIndex": 11 },
+            { "hole": 3, "gross": 5, "par": 5, "strokeIndex": 7 },
+            { "hole": 4, "gross": 4, "par": 4, "strokeIndex": 3 },
+            { "hole": 5, "gross": 3, "par": 3, "strokeIndex": 17 },
+            { "hole": 6, "gross": 4, "par": 4, "strokeIndex": 13 }
+          ]
+        },
+        {
+          "name": "Riley",
+          "ghin": "1002004",
+          "handicapIndex": 16.8,
+          "courseHandicap": 18,
+          "holes": [
+            { "hole": 1, "gross": 6, "par": 4, "strokeIndex": 9 },
+            { "hole": 2, "gross": 5, "par": 4, "strokeIndex": 11 },
+            { "hole": 3, "gross": 7, "par": 5, "strokeIndex": 7 },
+            { "hole": 4, "gross": 6, "par": 4, "strokeIndex": 3 },
+            { "hole": 5, "gross": 4, "par": 3, "strokeIndex": 17 },
+            { "hole": 6, "gross": 5, "par": 4, "strokeIndex": 13 }
+          ]
+        }
+      ],
+      "sixes": {
+        "rotation": [
+          { "holes": [1, 2, 3, 4, 5, 6], "teams": [["Alex", "Jordan"], ["Sam", "Riley"]] }
+        ]
+      }
+    }
+  ]
+}
