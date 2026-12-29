@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 48" fill="none" role="img" aria-label="The Punchbowl">
+  <ellipse cx="35" cy="26" rx="18" ry="12" stroke="#ffffff" stroke-width="1.6"/>
+  <ellipse cx="35" cy="26" rx="10" ry="6.2" stroke="#ffffff" stroke-width="1.4"/>
+  <path d="M35 14.5v-8" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M35.2 6.6h7.2l-2.2 2.3 2.2 2.3H35.2z" fill="#ffffff"/>
+</svg>
