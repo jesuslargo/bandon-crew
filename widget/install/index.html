@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Mayor's Cup home screen widget</title>
+    <meta name="description" content="Add the Mayor's Cup widget to your iPhone home screen." />
+    <meta name="theme-color" content="#f5f5f7" />
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #f5f5f7;
+        color: #1d1d1f;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      }
+      main {
+        width: min(430px, 100%);
+        margin: 0 auto;
+        padding: 36px 22px 48px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 34px;
+        line-height: 1.05;
+        letter-spacing: -0.03em;
+        font-weight: 700;
+      }
+      .lead {
+        margin: 12px 0 0;
+        font-size: 19px;
+        line-height: 1.35;
+        color: #6e6e73;
+      }
+      ol {
+        margin: 28px 0 0;
+        padding: 0;
+        list-style: none;
+        counter-reset: step;
+      }
+      li {
+        counter-increment: step;
+        background: #fff;
+        border-radius: 18px;
+        padding: 16px 16px 16px 58px;
+        margin-top: 12px;
+        position: relative;
+        font-size: 17px;
+        line-height: 1.4;
+      }
+      li::before {
+        content: counter(step);
+        position: absolute;
+        left: 16px;
+        top: 16px;
+        width: 28px;
+        height: 28px;
+        border-radius: 999px;
+        background: #1d1d1f;
+        color: #fff;
+        font-size: 15px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      a { color: #0071e3; }
+      label {
+        display: block;
+        margin-top: 22px;
+        font-size: 15px;
+        color: #6e6e73;
+      }
+      select {
+        width: 100%;
+        min-height: 48px;
+        margin-top: 8px;
+        border: 0;
+        border-radius: 14px;
+        background: #fff;
+        padding: 0 12px;
+        font-size: 17px;
+      }
+      .code {
+        margin: 8px 0 0;
+        font-size: 15px;
+        color: #1d1d1f;
+      }
+      button {
+        width: 100%;
+        min-height: 54px;
+        margin-top: 22px;
+        border: 0;
+        border-radius: 16px;
+        background: #0071e3;
+        color: #fff;
+        font-size: 20px;
+        font-weight: 600;
+      }
+      pre {
+        margin: 16px 0 0;
+        max-height: 280px;
+        overflow: auto;
+        background: #fff;
+        border-radius: 16px;
+        padding: 14px;
+        font-size: 12px;
+        line-height: 1.4;
+        white-space: pre-wrap;
+      }
+      .status {
+        min-height: 22px;
+        margin: 10px 0 0;
+        text-align: center;
+        color: #6e6e73;
+        font-size: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Home screen widget</h1>
+      <p class="lead">Your Mayor's Cup rounds, tee times, and Bandon weather, right on your iPhone.</p>
+      <ol>
+        <li>Get <a href="https://apps.apple.com/app/scriptable/id1405459188">Scriptable from the App Store</a>.</li>
+        <li>Tap Copy script, open Scriptable, tap +, paste, and name it Mayors Cup.</li>
+        <li>Long-press the home screen, tap +, choose Scriptable, pick the medium size, and add it.</li>
+        <li>Long-press the widget, choose Edit Widget, set Script to Mayors Cup, and set Parameter to your name code.</li>
+      </ol>
+      <label>
+        Your name
+        <select id="who"></select>
+      </label>
+      <p class="code" id="code">Name code: jesse-long</p>
+      <button type="button" id="copy">Copy script</button>
+      <p class="status" id="status"></p>
+      <pre id="script">Loading script…</pre>
+    </main>
+    <script>
+      const who = document.getElementById('who')
+      const code = document.getElementById('code')
+      const script = document.getElementById('script')
+      const status = document.getElementById('status')
+
+      function showCode() {
+        code.textContent = 'Name code: ' + (who.value || 'jesse-long')
+      }
+
+      fetch('../data.json')
+        .then((response) => response.json())
+        .then((feed) => {
+          const players = Object.entries(feed.players).sort((a, b) => a[1].name.localeCompare(b[1].name))
+          who.innerHTML = players.map(([slug, player]) => {
+            const selected = slug === 'jesse-long' ? ' selected' : ''
+            return '<option value="' + slug + '"' + selected + '>' + player.name + '</option>'
+          }).join('')
+          showCode()
+        })
+        .catch(() => {
+          who.innerHTML = '<option value="jesse-long">Jesse Long</option>'
+          showCode()
+        })
+
+      who.addEventListener('change', showCode)
+
+      fetch('../MayorsCup.js')
+        .then((response) => response.text())
+        .then((text) => {
+          script.textContent = text
+        })
+        .catch(() => {
+          script.textContent = 'The script could not be loaded. Try again in a moment.'
+        })
+
+      document.getElementById('copy').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(script.textContent)
+          status.textContent = 'Copied. Open Scriptable and paste.'
+        } catch (error) {
+          status.textContent = 'Press and hold the script below, then copy it.'
+        }
+      })
+    </script>
+  </body>
+</html>

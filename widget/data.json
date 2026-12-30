@@ -1,0 +1,3218 @@
+{
+  "tripStart": "2027-01-10",
+  "tripEnd": "2027-01-14",
+  "events": [
+    {
+      "day": "2027-01-10",
+      "time": "11:45",
+      "title": "Arrive",
+      "detail": "Arrive by 11:45 AM and pay the pot."
+    },
+    {
+      "day": "2027-01-10",
+      "time": "12:45",
+      "title": "Group photo",
+      "detail": "Group photo at 12:45 PM."
+    },
+    {
+      "day": "2027-01-10",
+      "time": "",
+      "title": "Check in at The Lodge",
+      "detail": "Check in after the round. Dinner on your own."
+    },
+    {
+      "day": "2027-01-10",
+      "time": "20:30",
+      "title": "Fire pit",
+      "detail": "Main Lodge fire pit. Tee prizes, part 1."
+    },
+    {
+      "day": "2027-01-11",
+      "time": "20:30",
+      "title": "Fire pit",
+      "detail": "Main Lodge fire pit. Tee prizes, part 2."
+    },
+    {
+      "day": "2027-01-12",
+      "time": "20:30",
+      "title": "Fire pit",
+      "detail": "Main Lodge fire pit."
+    },
+    {
+      "day": "2027-01-13",
+      "time": "20:30",
+      "title": "Fire pit",
+      "detail": "Main Lodge fire pit."
+    }
+  ],
+  "players": {
+    "monte-koch": {
+      "name": "Monte Koch",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Brad Cox",
+          "opponents": [
+            "Erich Bradley",
+            "John Capuzelo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:30",
+          "partner": "Brad Cox",
+          "opponents": [
+            "Max Franks",
+            "Grant Halloran"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:50",
+          "partner": "Brad Cox",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:10",
+          "partner": "Ben Fowler",
+          "opponents": [
+            "Mason Koch",
+            "Caitlyn Doyle"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:50",
+          "partner": "Brad Cox",
+          "opponents": [
+            "Andrew Huntsman",
+            "Libby Francke"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "patrick-aguirre": {
+      "name": "Patrick Aguirre",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Diego Aguirre",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:40",
+          "partner": "Diego Aguirre",
+          "opponents": [
+            "Don Shaw",
+            "Joe O'Brien"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:10",
+          "partner": "Diego Aguirre",
+          "opponents": [
+            "Caitlyn Doyle",
+            "Libby Francke"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:00",
+          "partner": "Diego Aguirre",
+          "opponents": [
+            "Erich Bradley",
+            "John Capuzelo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:00",
+          "partner": "Diego Aguirre",
+          "opponents": [
+            "Joe Hardiman",
+            "Ron Herschberger"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "diego-aguirre": {
+      "name": "Diego Aguirre",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Patrick Aguirre",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:40",
+          "partner": "Patrick Aguirre",
+          "opponents": [
+            "Don Shaw",
+            "Joe O'Brien"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:10",
+          "partner": "Patrick Aguirre",
+          "opponents": [
+            "Caitlyn Doyle",
+            "Libby Francke"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:00",
+          "partner": "Patrick Aguirre",
+          "opponents": [
+            "Erich Bradley",
+            "John Capuzelo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:00",
+          "partner": "Patrick Aguirre",
+          "opponents": [
+            "Joe Hardiman",
+            "Ron Herschberger"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "greg-elliott": {
+      "name": "Greg Elliott",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Nick Surber",
+          "opponents": [
+            "Joe Hardiman",
+            "Joe O'Brien"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:30",
+          "partner": "Nick Surber",
+          "opponents": [
+            "Brad Herron",
+            "Mike Cullum"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:50",
+          "partner": "Nick Surber",
+          "opponents": [
+            "Steve Lanning",
+            "Garrett Lanning"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:00",
+          "partner": "Nick Surber",
+          "opponents": [
+            "Kris Stromberg",
+            "Charlie Hall"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:20",
+          "partner": "Nick Surber",
+          "opponents": [
+            "Mark Rickart",
+            "Shane O'Malley"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "ben-fowler": {
+      "name": "Ben Fowler",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Stan Mikalonis",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:00",
+          "partner": "Stan Mikalonis",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:20",
+          "partner": "Stan Mikalonis",
+          "opponents": [
+            "Kris Stromberg",
+            "Charlie Hall"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:10",
+          "partner": "Monte Koch",
+          "opponents": [
+            "Mason Koch",
+            "Caitlyn Doyle"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:10",
+          "partner": "Stan Mikalonis",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "brad-cox": {
+      "name": "Brad Cox",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Monte Koch",
+          "opponents": [
+            "Erich Bradley",
+            "John Capuzelo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:30",
+          "partner": "Monte Koch",
+          "opponents": [
+            "Max Franks",
+            "Grant Halloran"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:50",
+          "partner": "Monte Koch",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:40",
+          "partner": "Stan Mikalonis",
+          "opponents": [
+            "Mike Sangiocomo",
+            "Brady Royer"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:50",
+          "partner": "Monte Koch",
+          "opponents": [
+            "Andrew Huntsman",
+            "Libby Francke"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "stan-mikalonis": {
+      "name": "Stan Mikalonis",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Ben Fowler",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:00",
+          "partner": "Ben Fowler",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:20",
+          "partner": "Ben Fowler",
+          "opponents": [
+            "Kris Stromberg",
+            "Charlie Hall"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:40",
+          "partner": "Brad Cox",
+          "opponents": [
+            "Mike Sangiocomo",
+            "Brady Royer"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:10",
+          "partner": "Ben Fowler",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "nick-surber": {
+      "name": "Nick Surber",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Greg Elliott",
+          "opponents": [
+            "Joe Hardiman",
+            "Joe O'Brien"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:30",
+          "partner": "Greg Elliott",
+          "opponents": [
+            "Brad Herron",
+            "Mike Cullum"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:50",
+          "partner": "Greg Elliott",
+          "opponents": [
+            "Steve Lanning",
+            "Garrett Lanning"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:00",
+          "partner": "Greg Elliott",
+          "opponents": [
+            "Kris Stromberg",
+            "Charlie Hall"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:20",
+          "partner": "Greg Elliott",
+          "opponents": [
+            "Mark Rickart",
+            "Shane O'Malley"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "mason-koch": {
+      "name": "Mason Koch",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Caitlyn Doyle",
+          "opponents": [
+            "Richard Davison",
+            "Steve Sangiocomo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:50",
+          "partner": "Caitlyn Doyle",
+          "opponents": [
+            "Mark Rickart",
+            "Shane O'Malley"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:00",
+          "partner": "Andrew Huntsman",
+          "opponents": [
+            "Bobby Parsons",
+            "Andy Tapper"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:10",
+          "partner": "Caitlyn Doyle",
+          "opponents": [
+            "Monte Koch",
+            "Ben Fowler"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:50",
+          "partner": "Caitlyn Doyle",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "caitlyn-doyle": {
+      "name": "Caitlyn Doyle",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Mason Koch",
+          "opponents": [
+            "Richard Davison",
+            "Steve Sangiocomo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:50",
+          "partner": "Mason Koch",
+          "opponents": [
+            "Mark Rickart",
+            "Shane O'Malley"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:10",
+          "partner": "Libby Francke",
+          "opponents": [
+            "Patrick Aguirre",
+            "Diego Aguirre"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:10",
+          "partner": "Mason Koch",
+          "opponents": [
+            "Monte Koch",
+            "Ben Fowler"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:50",
+          "partner": "Mason Koch",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "libby-francke": {
+      "name": "Libby Francke",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Andrew Huntsman",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:50",
+          "partner": "Andrew Huntsman",
+          "opponents": [
+            "Mike Sangiocomo",
+            "Brady Royer"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:10",
+          "partner": "Caitlyn Doyle",
+          "opponents": [
+            "Patrick Aguirre",
+            "Diego Aguirre"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:50",
+          "partner": "Andrew Huntsman",
+          "opponents": [
+            "Jeremy Branconi",
+            "Joe Gilmore"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:50",
+          "partner": "Andrew Huntsman",
+          "opponents": [
+            "Monte Koch",
+            "Brad Cox"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "andrew-huntsman": {
+      "name": "Andrew Huntsman",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Libby Francke",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:50",
+          "partner": "Libby Francke",
+          "opponents": [
+            "Mike Sangiocomo",
+            "Brady Royer"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:00",
+          "partner": "Mason Koch",
+          "opponents": [
+            "Bobby Parsons",
+            "Andy Tapper"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:50",
+          "partner": "Libby Francke",
+          "opponents": [
+            "Jeremy Branconi",
+            "Joe Gilmore"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:50",
+          "partner": "Libby Francke",
+          "opponents": [
+            "Monte Koch",
+            "Brad Cox"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "todd-kubo": {
+      "name": "Todd Kubo",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Darrin Fossum",
+          "opponents": [
+            "Bobby Parsons",
+            "Andy Tapper"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:20",
+          "partner": "Darrin Fossum",
+          "opponents": [
+            "Kris Stromberg",
+            "Charlie Hall"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:30",
+          "partner": "Darrin Fossum",
+          "opponents": [
+            "Mike Sangiocomo",
+            "Brady Royer"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:30",
+          "partner": "Darrin Fossum",
+          "opponents": [
+            "Mark Rickart",
+            "Shane O'Malley"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:40",
+          "partner": "Darrin Fossum",
+          "opponents": [
+            "Richard Davison",
+            "Steve Sangiocomo"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "darrin-fossum": {
+      "name": "Darrin Fossum",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Todd Kubo",
+          "opponents": [
+            "Bobby Parsons",
+            "Andy Tapper"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:20",
+          "partner": "Todd Kubo",
+          "opponents": [
+            "Kris Stromberg",
+            "Charlie Hall"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:30",
+          "partner": "Todd Kubo",
+          "opponents": [
+            "Mike Sangiocomo",
+            "Brady Royer"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:30",
+          "partner": "Todd Kubo",
+          "opponents": [
+            "Mark Rickart",
+            "Shane O'Malley"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:40",
+          "partner": "Todd Kubo",
+          "opponents": [
+            "Richard Davison",
+            "Steve Sangiocomo"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "brad-herron": {
+      "name": "Brad Herron",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Mike Cullum",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:30",
+          "partner": "Mike Cullum",
+          "opponents": [
+            "Greg Elliott",
+            "Nick Surber"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:20",
+          "partner": "Mike Cullum",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:20",
+          "partner": "Mike Cullum",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:40",
+          "partner": "Mike Cullum",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "mike-cullum": {
+      "name": "Mike Cullum",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Brad Herron",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:30",
+          "partner": "Brad Herron",
+          "opponents": [
+            "Greg Elliott",
+            "Nick Surber"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:20",
+          "partner": "Brad Herron",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:20",
+          "partner": "Brad Herron",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:40",
+          "partner": "Brad Herron",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "jeremy-branconi": {
+      "name": "Jeremy Branconi",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Joe Gilmore",
+          "opponents": [
+            "Mark Rickart",
+            "Shane O'Malley"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:10",
+          "partner": "Joe Gilmore",
+          "opponents": [
+            "Steve Lanning",
+            "Garrett Lanning"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:30",
+          "partner": "Joe Gilmore",
+          "opponents": [
+            "Erich Bradley",
+            "John Capuzelo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:50",
+          "partner": "Joe Gilmore",
+          "opponents": [
+            "Andrew Huntsman",
+            "Libby Francke"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:30",
+          "partner": "Joe Gilmore",
+          "opponents": [
+            "Max Franks",
+            "Grant Halloran"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "joe-gilmore": {
+      "name": "Joe Gilmore",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Jeremy Branconi",
+          "opponents": [
+            "Mark Rickart",
+            "Shane O'Malley"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:10",
+          "partner": "Jeremy Branconi",
+          "opponents": [
+            "Steve Lanning",
+            "Garrett Lanning"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:30",
+          "partner": "Jeremy Branconi",
+          "opponents": [
+            "Erich Bradley",
+            "John Capuzelo"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:50",
+          "partner": "Jeremy Branconi",
+          "opponents": [
+            "Andrew Huntsman",
+            "Libby Francke"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:30",
+          "partner": "Jeremy Branconi",
+          "opponents": [
+            "Max Franks",
+            "Grant Halloran"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "kris-stromberg": {
+      "name": "Kris Stromberg",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Charlie Hall",
+          "opponents": [
+            "Don Shaw",
+            "Ron Herschberger"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:20",
+          "partner": "Charlie Hall",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:20",
+          "partner": "Charlie Hall",
+          "opponents": [
+            "Ben Fowler",
+            "Stan Mikalonis"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:00",
+          "partner": "Charlie Hall",
+          "opponents": [
+            "Greg Elliott",
+            "Nick Surber"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:20",
+          "partner": "Charlie Hall",
+          "opponents": [
+            "Steve Lanning",
+            "Garrett Lanning"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "charlie-hall": {
+      "name": "Charlie Hall",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Kris Stromberg",
+          "opponents": [
+            "Don Shaw",
+            "Ron Herschberger"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:20",
+          "partner": "Kris Stromberg",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:20",
+          "partner": "Kris Stromberg",
+          "opponents": [
+            "Ben Fowler",
+            "Stan Mikalonis"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:00",
+          "partner": "Kris Stromberg",
+          "opponents": [
+            "Greg Elliott",
+            "Nick Surber"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:20",
+          "partner": "Kris Stromberg",
+          "opponents": [
+            "Steve Lanning",
+            "Garrett Lanning"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "dave-bridgman": {
+      "name": "Dave Bridgman",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Dave Bridgman Sr",
+          "opponents": [
+            "Ben Fowler",
+            "Stan Mikalonis"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:00",
+          "partner": "Dave Bridgman Sr",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:40",
+          "partner": "Dave Bridgman Sr",
+          "opponents": [
+            "Don Shaw",
+            "Ron Herschberger"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:30",
+          "partner": "Dave Bridgman Sr",
+          "opponents": [
+            "Richard Davison",
+            "Steve Sangiocomo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:40",
+          "partner": "Dave Bridgman Sr",
+          "opponents": [
+            "Brad Herron",
+            "Mike Cullum"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "dave-bridgman-sr": {
+      "name": "Dave Bridgman Sr",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Dave Bridgman",
+          "opponents": [
+            "Ben Fowler",
+            "Stan Mikalonis"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:00",
+          "partner": "Dave Bridgman",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:40",
+          "partner": "Dave Bridgman",
+          "opponents": [
+            "Don Shaw",
+            "Ron Herschberger"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:30",
+          "partner": "Dave Bridgman",
+          "opponents": [
+            "Richard Davison",
+            "Steve Sangiocomo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:40",
+          "partner": "Dave Bridgman",
+          "opponents": [
+            "Brad Herron",
+            "Mike Cullum"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "jesse-long": {
+      "name": "Jesse Long",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "August Sebastiani",
+          "opponents": [
+            "Libby Francke",
+            "Andrew Huntsman"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:00",
+          "partner": "August Sebastiani",
+          "opponents": [
+            "Ben Fowler",
+            "Stan Mikalonis"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:10",
+          "partner": "August Sebastiani",
+          "opponents": [
+            "Max Franks",
+            "Grant Halloran"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:50",
+          "partner": "August Sebastiani",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:00",
+          "partner": "August Sebastiani",
+          "opponents": [
+            "Mike Sangiocomo",
+            "Brady Royer"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "august-sebastiani": {
+      "name": "August Sebastiani",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Jesse Long",
+          "opponents": [
+            "Libby Francke",
+            "Andrew Huntsman"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:00",
+          "partner": "Jesse Long",
+          "opponents": [
+            "Ben Fowler",
+            "Stan Mikalonis"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:10",
+          "partner": "Jesse Long",
+          "opponents": [
+            "Max Franks",
+            "Grant Halloran"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:50",
+          "partner": "Jesse Long",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:00",
+          "partner": "Jesse Long",
+          "opponents": [
+            "Mike Sangiocomo",
+            "Brady Royer"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "bobby-parsons": {
+      "name": "Bobby Parsons",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Andy Tapper",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:10",
+          "partner": "Andy Tapper",
+          "opponents": [
+            "Joe Hardiman",
+            "Ron Herschberger"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:00",
+          "partner": "Andy Tapper",
+          "opponents": [
+            "Mason Koch",
+            "Andrew Huntsman"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:40",
+          "partner": "Andy Tapper",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:10",
+          "partner": "Andy Tapper",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "andy-tapper": {
+      "name": "Andy Tapper",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Bobby Parsons",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:10",
+          "partner": "Bobby Parsons",
+          "opponents": [
+            "Joe Hardiman",
+            "Ron Herschberger"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:00",
+          "partner": "Bobby Parsons",
+          "opponents": [
+            "Mason Koch",
+            "Andrew Huntsman"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:40",
+          "partner": "Bobby Parsons",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:10",
+          "partner": "Bobby Parsons",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "erich-bradley": {
+      "name": "Erich Bradley",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "John Capuzelo",
+          "opponents": [
+            "Monte Koch",
+            "Brad Cox"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:20",
+          "partner": "John Capuzelo",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:30",
+          "partner": "John Capuzelo",
+          "opponents": [
+            "Jeremy Branconi",
+            "Joe Gilmore"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:00",
+          "partner": "John Capuzelo",
+          "opponents": [
+            "Patrick Aguirre",
+            "Diego Aguirre"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:30",
+          "partner": "John Capuzelo",
+          "opponents": [
+            "Don Shaw",
+            "Joe O'Brien"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "john-capuzelo": {
+      "name": "John Capuzelo",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Erich Bradley",
+          "opponents": [
+            "Monte Koch",
+            "Brad Cox"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:20",
+          "partner": "Erich Bradley",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:30",
+          "partner": "Erich Bradley",
+          "opponents": [
+            "Jeremy Branconi",
+            "Joe Gilmore"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:00",
+          "partner": "Erich Bradley",
+          "opponents": [
+            "Patrick Aguirre",
+            "Diego Aguirre"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:30",
+          "partner": "Erich Bradley",
+          "opponents": [
+            "Don Shaw",
+            "Joe O'Brien"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "mark-rickart": {
+      "name": "Mark Rickart",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Shane O'Malley",
+          "opponents": [
+            "Jeremy Branconi",
+            "Joe Gilmore"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:50",
+          "partner": "Shane O'Malley",
+          "opponents": [
+            "Mason Koch",
+            "Caitlyn Doyle"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:40",
+          "partner": "Shane O'Malley",
+          "opponents": [
+            "Joe Hardiman",
+            "Joe O'Brien"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:30",
+          "partner": "Shane O'Malley",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:20",
+          "partner": "Shane O'Malley",
+          "opponents": [
+            "Greg Elliott",
+            "Nick Surber"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "shane-o-malley": {
+      "name": "Shane O'Malley",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Mark Rickart",
+          "opponents": [
+            "Jeremy Branconi",
+            "Joe Gilmore"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:50",
+          "partner": "Mark Rickart",
+          "opponents": [
+            "Mason Koch",
+            "Caitlyn Doyle"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:40",
+          "partner": "Mark Rickart",
+          "opponents": [
+            "Joe Hardiman",
+            "Joe O'Brien"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:30",
+          "partner": "Mark Rickart",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:20",
+          "partner": "Mark Rickart",
+          "opponents": [
+            "Greg Elliott",
+            "Nick Surber"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "steve-lanning": {
+      "name": "Steve Lanning",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Garrett Lanning",
+          "opponents": [
+            "Max Franks",
+            "Grant Halloran"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:10",
+          "partner": "Garrett Lanning",
+          "opponents": [
+            "Jeremy Branconi",
+            "Joe Gilmore"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:50",
+          "partner": "Garrett Lanning",
+          "opponents": [
+            "Greg Elliott",
+            "Nick Surber"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:10",
+          "partner": "Garrett Lanning",
+          "opponents": [
+            "Joe O'Brien",
+            "Ron Herschberger"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:20",
+          "partner": "Garrett Lanning",
+          "opponents": [
+            "Kris Stromberg",
+            "Charlie Hall"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "garrett-lanning": {
+      "name": "Garrett Lanning",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Steve Lanning",
+          "opponents": [
+            "Max Franks",
+            "Grant Halloran"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:10",
+          "partner": "Steve Lanning",
+          "opponents": [
+            "Jeremy Branconi",
+            "Joe Gilmore"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:50",
+          "partner": "Steve Lanning",
+          "opponents": [
+            "Greg Elliott",
+            "Nick Surber"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:10",
+          "partner": "Steve Lanning",
+          "opponents": [
+            "Joe O'Brien",
+            "Ron Herschberger"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:20",
+          "partner": "Steve Lanning",
+          "opponents": [
+            "Kris Stromberg",
+            "Charlie Hall"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "richard-davison": {
+      "name": "Richard Davison",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Steve Sangiocomo",
+          "opponents": [
+            "Mason Koch",
+            "Caitlyn Doyle"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:40",
+          "partner": "Steve Sangiocomo",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:00",
+          "partner": "Steve Sangiocomo",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:30",
+          "partner": "Steve Sangiocomo",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:40",
+          "partner": "Steve Sangiocomo",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "steve-sangiocomo": {
+      "name": "Steve Sangiocomo",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Richard Davison",
+          "opponents": [
+            "Mason Koch",
+            "Caitlyn Doyle"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:40",
+          "partner": "Richard Davison",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:00",
+          "partner": "Richard Davison",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:30",
+          "partner": "Richard Davison",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:40",
+          "partner": "Richard Davison",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "mike-sangiocomo": {
+      "name": "Mike Sangiocomo",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Brady Royer",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:50",
+          "partner": "Brady Royer",
+          "opponents": [
+            "Andrew Huntsman",
+            "Libby Francke"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:30",
+          "partner": "Brady Royer",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:40",
+          "partner": "Brady Royer",
+          "opponents": [
+            "Brad Cox",
+            "Stan Mikalonis"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:00",
+          "partner": "Brady Royer",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "brady-royer": {
+      "name": "Brady Royer",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Mike Sangiocomo",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:50",
+          "partner": "Mike Sangiocomo",
+          "opponents": [
+            "Andrew Huntsman",
+            "Libby Francke"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:30",
+          "partner": "Mike Sangiocomo",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:40",
+          "partner": "Mike Sangiocomo",
+          "opponents": [
+            "Brad Cox",
+            "Stan Mikalonis"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:00",
+          "partner": "Mike Sangiocomo",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "don-shaw": {
+      "name": "Don Shaw",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Ron Herschberger",
+          "opponents": [
+            "Kris Stromberg",
+            "Charlie Hall"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:40",
+          "partner": "Joe O'Brien",
+          "opponents": [
+            "Patrick Aguirre",
+            "Diego Aguirre"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:40",
+          "partner": "Ron Herschberger",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:20",
+          "partner": "Joe Hardiman",
+          "opponents": [
+            "Max Franks",
+            "Grant Halloran"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:30",
+          "partner": "Joe O'Brien",
+          "opponents": [
+            "Erich Bradley",
+            "John Capuzelo"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "joe-hardiman": {
+      "name": "Joe Hardiman",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Joe O'Brien",
+          "opponents": [
+            "Greg Elliott",
+            "Nick Surber"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:10",
+          "partner": "Ron Herschberger",
+          "opponents": [
+            "Bobby Parsons",
+            "Andy Tapper"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:40",
+          "partner": "Joe O'Brien",
+          "opponents": [
+            "Mark Rickart",
+            "Shane O'Malley"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:20",
+          "partner": "Don Shaw",
+          "opponents": [
+            "Max Franks",
+            "Grant Halloran"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:00",
+          "partner": "Ron Herschberger",
+          "opponents": [
+            "Patrick Aguirre",
+            "Diego Aguirre"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "joe-o-brien": {
+      "name": "Joe O'Brien",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Joe Hardiman",
+          "opponents": [
+            "Greg Elliott",
+            "Nick Surber"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:40",
+          "partner": "Don Shaw",
+          "opponents": [
+            "Patrick Aguirre",
+            "Diego Aguirre"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:40",
+          "partner": "Joe Hardiman",
+          "opponents": [
+            "Mark Rickart",
+            "Shane O'Malley"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:10",
+          "partner": "Ron Herschberger",
+          "opponents": [
+            "Steve Lanning",
+            "Garrett Lanning"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:30",
+          "partner": "Don Shaw",
+          "opponents": [
+            "Erich Bradley",
+            "John Capuzelo"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "ron-herschberger": {
+      "name": "Ron Herschberger",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Don Shaw",
+          "opponents": [
+            "Kris Stromberg",
+            "Charlie Hall"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:10",
+          "partner": "Joe Hardiman",
+          "opponents": [
+            "Bobby Parsons",
+            "Andy Tapper"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:40",
+          "partner": "Don Shaw",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:10",
+          "partner": "Joe O'Brien",
+          "opponents": [
+            "Steve Lanning",
+            "Garrett Lanning"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:00",
+          "partner": "Joe Hardiman",
+          "opponents": [
+            "Patrick Aguirre",
+            "Diego Aguirre"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "dante-heitschmidt": {
+      "name": "Dante Heitschmidt",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Aaron Wong",
+          "opponents": [
+            "Mike Sangiocomo",
+            "Brady Royer"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:20",
+          "partner": "Aaron Wong",
+          "opponents": [
+            "Erich Bradley",
+            "John Capuzelo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:20",
+          "partner": "Aaron Wong",
+          "opponents": [
+            "Brad Herron",
+            "Mike Cullum"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:40",
+          "partner": "Aaron Wong",
+          "opponents": [
+            "Bobby Parsons",
+            "Andy Tapper"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:50",
+          "partner": "Aaron Wong",
+          "opponents": [
+            "Mason Koch",
+            "Caitlyn Doyle"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "aaron-wong": {
+      "name": "Aaron Wong",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Dante Heitschmidt",
+          "opponents": [
+            "Mike Sangiocomo",
+            "Brady Royer"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:20",
+          "partner": "Dante Heitschmidt",
+          "opponents": [
+            "Erich Bradley",
+            "John Capuzelo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "08:20",
+          "partner": "Dante Heitschmidt",
+          "opponents": [
+            "Brad Herron",
+            "Mike Cullum"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:40",
+          "partner": "Dante Heitschmidt",
+          "opponents": [
+            "Bobby Parsons",
+            "Andy Tapper"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:50",
+          "partner": "Dante Heitschmidt",
+          "opponents": [
+            "Mason Koch",
+            "Caitlyn Doyle"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "max-franks": {
+      "name": "Max Franks",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Grant Halloran",
+          "opponents": [
+            "Steve Lanning",
+            "Garrett Lanning"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:30",
+          "partner": "Grant Halloran",
+          "opponents": [
+            "Monte Koch",
+            "Brad Cox"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:10",
+          "partner": "Grant Halloran",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:20",
+          "partner": "Grant Halloran",
+          "opponents": [
+            "Don Shaw",
+            "Joe Hardiman"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:30",
+          "partner": "Grant Halloran",
+          "opponents": [
+            "Jeremy Branconi",
+            "Joe Gilmore"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "grant-halloran": {
+      "name": "Grant Halloran",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Max Franks",
+          "opponents": [
+            "Steve Lanning",
+            "Garrett Lanning"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:30",
+          "partner": "Max Franks",
+          "opponents": [
+            "Monte Koch",
+            "Brad Cox"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:10",
+          "partner": "Max Franks",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:20",
+          "partner": "Max Franks",
+          "opponents": [
+            "Don Shaw",
+            "Joe Hardiman"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:30",
+          "partner": "Max Franks",
+          "opponents": [
+            "Jeremy Branconi",
+            "Joe Gilmore"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "mickey-breen": {
+      "name": "Mickey Breen",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Paul Giusto",
+          "opponents": [
+            "Patrick Aguirre",
+            "Diego Aguirre"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:40",
+          "partner": "Paul Giusto",
+          "opponents": [
+            "Richard Davison",
+            "Steve Sangiocomo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:50",
+          "partner": "Paul Giusto",
+          "opponents": [
+            "Monte Koch",
+            "Brad Cox"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:20",
+          "partner": "Paul Giusto",
+          "opponents": [
+            "Brad Herron",
+            "Mike Cullum"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:10",
+          "partner": "Paul Giusto",
+          "opponents": [
+            "Ben Fowler",
+            "Stan Mikalonis"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "paul-giusto": {
+      "name": "Paul Giusto",
+      "preserve": false,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Mickey Breen",
+          "opponents": [
+            "Patrick Aguirre",
+            "Diego Aguirre"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "teeTime": "10:40",
+          "partner": "Mickey Breen",
+          "opponents": [
+            "Richard Davison",
+            "Steve Sangiocomo"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:50",
+          "partner": "Mickey Breen",
+          "opponents": [
+            "Monte Koch",
+            "Brad Cox"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "08:20",
+          "partner": "Mickey Breen",
+          "opponents": [
+            "Brad Herron",
+            "Mike Cullum"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "teeTime": "08:10",
+          "partner": "Mickey Breen",
+          "opponents": [
+            "Ben Fowler",
+            "Stan Mikalonis"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "george-bevan": {
+      "name": "George Bevan",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "Joe Bevan",
+          "opponents": [
+            "Brad Herron",
+            "Mike Cullum"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:00",
+          "partner": "Joe Bevan",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:00",
+          "partner": "Joe Bevan",
+          "opponents": [
+            "Richard Davison",
+            "Steve Sangiocomo"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:50",
+          "partner": "Joe Bevan",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:10",
+          "partner": "Joe Bevan",
+          "opponents": [
+            "Bobby Parsons",
+            "Andy Tapper"
+          ],
+          "preserve": false
+        }
+      ]
+    },
+    "joe-bevan": {
+      "name": "Joe Bevan",
+      "preserve": true,
+      "rounds": [
+        {
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "teeTime": "13:00",
+          "partner": "George Bevan",
+          "opponents": [
+            "Brad Herron",
+            "Mike Cullum"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Pacific Dunes",
+          "teeTime": "10:00",
+          "partner": "George Bevan",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "teeTime": "09:00",
+          "partner": "George Bevan",
+          "opponents": [
+            "Richard Davison",
+            "Steve Sangiocomo"
+          ],
+          "preserve": true
+        },
+        {
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "teeTime": "09:50",
+          "partner": "George Bevan",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": false
+        },
+        {
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Bandon Dunes",
+          "teeTime": "08:10",
+          "partner": "George Bevan",
+          "opponents": [
+            "Bobby Parsons",
+            "Andy Tapper"
+          ],
+          "preserve": false
+        }
+      ]
+    }
+  }
+}

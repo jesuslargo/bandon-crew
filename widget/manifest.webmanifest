@@ -1,0 +1,23 @@
+{
+  "name": "Mayor's Cup widget",
+  "short_name": "Mayor's Cup",
+  "description": "Your Mayor's Cup schedule, weather, and bets.",
+  "start_url": "/bandon-crew/widget/",
+  "scope": "/bandon-crew/widget/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#d7c4a3",
+  "theme_color": "#d7c4a3",
+  "icons": [
+    {
+      "src": "/bandon-crew/widget/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/bandon-crew/widget/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
