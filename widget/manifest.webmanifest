@@ -6,8 +6,8 @@
   "scope": "/bandon-crew/widget/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#d7c4a3",
-  "theme_color": "#d7c4a3",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
   "icons": [
     {
       "src": "/bandon-crew/widget/apple-touch-icon.png",
