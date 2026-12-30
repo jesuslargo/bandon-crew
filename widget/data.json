@@ -51,9 +51,11 @@
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-monte-koch",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Brad Cox",
           "opponents": [
@@ -63,9 +65,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1030-bandon-dunes-max-franks",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:30",
           "partner": "Brad Cox",
           "opponents": [
@@ -75,9 +79,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0950-bandon-trails-monte-koch",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:50",
           "partner": "Brad Cox",
           "opponents": [
@@ -87,9 +93,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0910-old-macdonald-monte-koch",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:10",
           "partner": "Ben Fowler",
           "opponents": [
@@ -99,9 +107,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0850-pacific-dunes-andrew-huntsman",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:50",
           "partner": "Brad Cox",
           "opponents": [
@@ -110,16 +120,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "patrick-aguirre": {
       "name": "Patrick Aguirre",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-patrick-aguirre",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Diego Aguirre",
           "opponents": [
@@ -129,9 +143,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1040-pacific-dunes-don-shaw",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:40",
           "partner": "Diego Aguirre",
           "opponents": [
@@ -141,9 +157,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0810-bandon-trails-patrick-aguirre",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:10",
           "partner": "Diego Aguirre",
           "opponents": [
@@ -153,9 +171,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0900-old-macdonald-patrick-aguirre",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:00",
           "partner": "Diego Aguirre",
           "opponents": [
@@ -165,9 +185,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0800-bandon-dunes-patrick-aguirre",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:00",
           "partner": "Diego Aguirre",
           "opponents": [
@@ -176,16 +198,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "diego-aguirre": {
       "name": "Diego Aguirre",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-patrick-aguirre",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Patrick Aguirre",
           "opponents": [
@@ -195,9 +221,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1040-pacific-dunes-don-shaw",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:40",
           "partner": "Patrick Aguirre",
           "opponents": [
@@ -207,9 +235,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0810-bandon-trails-patrick-aguirre",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:10",
           "partner": "Patrick Aguirre",
           "opponents": [
@@ -219,9 +249,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0900-old-macdonald-patrick-aguirre",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:00",
           "partner": "Patrick Aguirre",
           "opponents": [
@@ -231,9 +263,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0800-bandon-dunes-patrick-aguirre",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:00",
           "partner": "Patrick Aguirre",
           "opponents": [
@@ -242,16 +276,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "greg-elliott": {
       "name": "Greg Elliott",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-greg-elliott",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Nick Surber",
           "opponents": [
@@ -261,9 +299,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1030-pacific-dunes-greg-elliott",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:30",
           "partner": "Nick Surber",
           "opponents": [
@@ -273,9 +313,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0850-bandon-trails-steve-lanning",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:50",
           "partner": "Nick Surber",
           "opponents": [
@@ -285,9 +327,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0800-old-macdonald-kris-stromberg",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:00",
           "partner": "Nick Surber",
           "opponents": [
@@ -297,9 +341,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0820-bandon-dunes-mark-rickart",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:20",
           "partner": "Nick Surber",
           "opponents": [
@@ -308,16 +354,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "ben-fowler": {
       "name": "Ben Fowler",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-ben-fowler",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Stan Mikalonis",
           "opponents": [
@@ -327,9 +377,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1000-bandon-dunes-ben-fowler",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:00",
           "partner": "Stan Mikalonis",
           "opponents": [
@@ -339,9 +391,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0920-bandon-trails-kris-stromberg",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:20",
           "partner": "Stan Mikalonis",
           "opponents": [
@@ -351,9 +405,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0910-old-macdonald-monte-koch",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:10",
           "partner": "Monte Koch",
           "opponents": [
@@ -363,9 +419,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0810-pacific-dunes-paul-giusto",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:10",
           "partner": "Stan Mikalonis",
           "opponents": [
@@ -374,16 +432,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "brad-cox": {
       "name": "Brad Cox",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-monte-koch",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Monte Koch",
           "opponents": [
@@ -393,9 +455,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1030-bandon-dunes-max-franks",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:30",
           "partner": "Monte Koch",
           "opponents": [
@@ -405,9 +469,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0950-bandon-trails-monte-koch",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:50",
           "partner": "Monte Koch",
           "opponents": [
@@ -417,9 +483,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0840-old-macdonald-brad-cox",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:40",
           "partner": "Stan Mikalonis",
           "opponents": [
@@ -429,9 +497,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0850-pacific-dunes-andrew-huntsman",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:50",
           "partner": "Monte Koch",
           "opponents": [
@@ -440,16 +510,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "stan-mikalonis": {
       "name": "Stan Mikalonis",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-ben-fowler",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Ben Fowler",
           "opponents": [
@@ -459,9 +533,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1000-bandon-dunes-ben-fowler",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:00",
           "partner": "Ben Fowler",
           "opponents": [
@@ -471,9 +547,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0920-bandon-trails-kris-stromberg",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:20",
           "partner": "Ben Fowler",
           "opponents": [
@@ -483,9 +561,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0840-old-macdonald-brad-cox",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:40",
           "partner": "Brad Cox",
           "opponents": [
@@ -495,9 +575,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0810-pacific-dunes-paul-giusto",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:10",
           "partner": "Ben Fowler",
           "opponents": [
@@ -506,16 +588,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "nick-surber": {
       "name": "Nick Surber",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-greg-elliott",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Greg Elliott",
           "opponents": [
@@ -525,9 +611,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1030-pacific-dunes-greg-elliott",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:30",
           "partner": "Greg Elliott",
           "opponents": [
@@ -537,9 +625,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0850-bandon-trails-steve-lanning",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:50",
           "partner": "Greg Elliott",
           "opponents": [
@@ -549,9 +639,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0800-old-macdonald-kris-stromberg",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:00",
           "partner": "Greg Elliott",
           "opponents": [
@@ -561,9 +653,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0820-bandon-dunes-mark-rickart",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:20",
           "partner": "Greg Elliott",
           "opponents": [
@@ -572,16 +666,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "mason-koch": {
       "name": "Mason Koch",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-richard-davison",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Caitlyn Doyle",
           "opponents": [
@@ -591,9 +689,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1050-pacific-dunes-mason-koch",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:50",
           "partner": "Caitlyn Doyle",
           "opponents": [
@@ -603,9 +703,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0800-bandon-trails-bobby-parsons",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:00",
           "partner": "Andrew Huntsman",
           "opponents": [
@@ -615,9 +717,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0910-old-macdonald-monte-koch",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:10",
           "partner": "Caitlyn Doyle",
           "opponents": [
@@ -627,9 +731,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0850-bandon-dunes-mason-koch",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:50",
           "partner": "Caitlyn Doyle",
           "opponents": [
@@ -638,16 +744,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "caitlyn-doyle": {
       "name": "Caitlyn Doyle",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-richard-davison",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Mason Koch",
           "opponents": [
@@ -657,9 +767,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1050-pacific-dunes-mason-koch",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:50",
           "partner": "Mason Koch",
           "opponents": [
@@ -669,9 +781,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0810-bandon-trails-patrick-aguirre",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:10",
           "partner": "Libby Francke",
           "opponents": [
@@ -681,9 +795,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0910-old-macdonald-monte-koch",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:10",
           "partner": "Mason Koch",
           "opponents": [
@@ -693,9 +809,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0850-bandon-dunes-mason-koch",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:50",
           "partner": "Mason Koch",
           "opponents": [
@@ -704,16 +822,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "libby-francke": {
       "name": "Libby Francke",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-libby-francke",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Andrew Huntsman",
           "opponents": [
@@ -723,9 +845,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1050-bandon-dunes-mike-sangiocomo",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:50",
           "partner": "Andrew Huntsman",
           "opponents": [
@@ -735,9 +859,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0810-bandon-trails-patrick-aguirre",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:10",
           "partner": "Caitlyn Doyle",
           "opponents": [
@@ -747,9 +873,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0850-old-macdonald-andrew-huntsman",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:50",
           "partner": "Andrew Huntsman",
           "opponents": [
@@ -759,9 +887,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0850-pacific-dunes-andrew-huntsman",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:50",
           "partner": "Andrew Huntsman",
           "opponents": [
@@ -770,16 +900,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "andrew-huntsman": {
       "name": "Andrew Huntsman",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-libby-francke",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Libby Francke",
           "opponents": [
@@ -789,9 +923,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1050-bandon-dunes-mike-sangiocomo",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:50",
           "partner": "Libby Francke",
           "opponents": [
@@ -801,9 +937,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0800-bandon-trails-bobby-parsons",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:00",
           "partner": "Mason Koch",
           "opponents": [
@@ -813,9 +951,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0850-old-macdonald-andrew-huntsman",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:50",
           "partner": "Libby Francke",
           "opponents": [
@@ -825,9 +965,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0850-pacific-dunes-andrew-huntsman",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:50",
           "partner": "Libby Francke",
           "opponents": [
@@ -836,16 +978,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "todd-kubo": {
       "name": "Todd Kubo",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-darrin-fossum",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Darrin Fossum",
           "opponents": [
@@ -855,9 +1001,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1020-bandon-dunes-darrin-fossum",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:20",
           "partner": "Darrin Fossum",
           "opponents": [
@@ -867,9 +1015,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0830-bandon-trails-mike-sangiocomo",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:30",
           "partner": "Darrin Fossum",
           "opponents": [
@@ -879,9 +1029,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0830-old-macdonald-darrin-fossum",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:30",
           "partner": "Darrin Fossum",
           "opponents": [
@@ -891,9 +1043,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0840-pacific-dunes-richard-davison",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:40",
           "partner": "Darrin Fossum",
           "opponents": [
@@ -902,16 +1056,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "darrin-fossum": {
       "name": "Darrin Fossum",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-darrin-fossum",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Todd Kubo",
           "opponents": [
@@ -921,9 +1079,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1020-bandon-dunes-darrin-fossum",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:20",
           "partner": "Todd Kubo",
           "opponents": [
@@ -933,9 +1093,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0830-bandon-trails-mike-sangiocomo",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:30",
           "partner": "Todd Kubo",
           "opponents": [
@@ -945,9 +1107,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0830-old-macdonald-darrin-fossum",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:30",
           "partner": "Todd Kubo",
           "opponents": [
@@ -957,9 +1121,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0840-pacific-dunes-richard-davison",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:40",
           "partner": "Todd Kubo",
           "opponents": [
@@ -968,16 +1134,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "brad-herron": {
       "name": "Brad Herron",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-brad-herron",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Mike Cullum",
           "opponents": [
@@ -987,9 +1157,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1030-pacific-dunes-greg-elliott",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:30",
           "partner": "Mike Cullum",
           "opponents": [
@@ -999,9 +1171,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0820-bandon-trails-dante-heitschmidt",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:20",
           "partner": "Mike Cullum",
           "opponents": [
@@ -1011,9 +1185,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0820-old-macdonald-paul-giusto",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:20",
           "partner": "Mike Cullum",
           "opponents": [
@@ -1023,9 +1199,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0840-bandon-dunes-dave-bridgman",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:40",
           "partner": "Mike Cullum",
           "opponents": [
@@ -1034,16 +1212,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "mike-cullum": {
       "name": "Mike Cullum",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-brad-herron",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Brad Herron",
           "opponents": [
@@ -1053,9 +1235,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1030-pacific-dunes-greg-elliott",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:30",
           "partner": "Brad Herron",
           "opponents": [
@@ -1065,9 +1249,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0820-bandon-trails-dante-heitschmidt",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:20",
           "partner": "Brad Herron",
           "opponents": [
@@ -1077,9 +1263,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0820-old-macdonald-paul-giusto",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:20",
           "partner": "Brad Herron",
           "opponents": [
@@ -1089,9 +1277,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0840-bandon-dunes-dave-bridgman",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:40",
           "partner": "Brad Herron",
           "opponents": [
@@ -1100,16 +1290,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "jeremy-branconi": {
       "name": "Jeremy Branconi",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-mark-rickart",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Joe Gilmore",
           "opponents": [
@@ -1119,9 +1313,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1010-bandon-dunes-jeremy-branconi",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:10",
           "partner": "Joe Gilmore",
           "opponents": [
@@ -1131,9 +1327,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0930-bandon-trails-erich-bradley",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:30",
           "partner": "Joe Gilmore",
           "opponents": [
@@ -1143,9 +1341,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0850-old-macdonald-andrew-huntsman",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:50",
           "partner": "Joe Gilmore",
           "opponents": [
@@ -1155,9 +1355,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0830-pacific-dunes-jeremy-branconi",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:30",
           "partner": "Joe Gilmore",
           "opponents": [
@@ -1166,16 +1368,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "joe-gilmore": {
       "name": "Joe Gilmore",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-mark-rickart",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Jeremy Branconi",
           "opponents": [
@@ -1185,9 +1391,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1010-bandon-dunes-jeremy-branconi",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:10",
           "partner": "Jeremy Branconi",
           "opponents": [
@@ -1197,9 +1405,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0930-bandon-trails-erich-bradley",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:30",
           "partner": "Jeremy Branconi",
           "opponents": [
@@ -1209,9 +1419,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0850-old-macdonald-andrew-huntsman",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:50",
           "partner": "Jeremy Branconi",
           "opponents": [
@@ -1221,9 +1433,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0830-pacific-dunes-jeremy-branconi",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:30",
           "partner": "Jeremy Branconi",
           "opponents": [
@@ -1232,16 +1446,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "kris-stromberg": {
       "name": "Kris Stromberg",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-don-shaw",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Charlie Hall",
           "opponents": [
@@ -1251,9 +1469,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1020-bandon-dunes-darrin-fossum",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:20",
           "partner": "Charlie Hall",
           "opponents": [
@@ -1263,9 +1483,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0920-bandon-trails-kris-stromberg",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:20",
           "partner": "Charlie Hall",
           "opponents": [
@@ -1275,9 +1497,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0800-old-macdonald-kris-stromberg",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:00",
           "partner": "Charlie Hall",
           "opponents": [
@@ -1287,9 +1511,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0820-pacific-dunes-kris-stromberg",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:20",
           "partner": "Charlie Hall",
           "opponents": [
@@ -1298,16 +1524,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "charlie-hall": {
       "name": "Charlie Hall",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-don-shaw",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Kris Stromberg",
           "opponents": [
@@ -1317,9 +1547,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1020-bandon-dunes-darrin-fossum",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:20",
           "partner": "Kris Stromberg",
           "opponents": [
@@ -1329,9 +1561,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0920-bandon-trails-kris-stromberg",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:20",
           "partner": "Kris Stromberg",
           "opponents": [
@@ -1341,9 +1575,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0800-old-macdonald-kris-stromberg",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:00",
           "partner": "Kris Stromberg",
           "opponents": [
@@ -1353,9 +1589,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0820-pacific-dunes-kris-stromberg",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:20",
           "partner": "Kris Stromberg",
           "opponents": [
@@ -1364,16 +1602,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "dave-bridgman": {
       "name": "Dave Bridgman",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-ben-fowler",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Dave Bridgman Sr",
           "opponents": [
@@ -1383,9 +1625,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1000-pacific-dunes-george-bevan",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:00",
           "partner": "Dave Bridgman Sr",
           "opponents": [
@@ -1395,9 +1639,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0940-bandon-trails-dave-bridgman",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:40",
           "partner": "Dave Bridgman Sr",
           "opponents": [
@@ -1407,9 +1653,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0930-old-macdonald-dave-bridgman",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:30",
           "partner": "Dave Bridgman Sr",
           "opponents": [
@@ -1419,9 +1667,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0840-bandon-dunes-dave-bridgman",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:40",
           "partner": "Dave Bridgman Sr",
           "opponents": [
@@ -1430,16 +1680,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "dave-bridgman-sr": {
       "name": "Dave Bridgman Sr",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-ben-fowler",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Dave Bridgman",
           "opponents": [
@@ -1449,9 +1703,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1000-pacific-dunes-george-bevan",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:00",
           "partner": "Dave Bridgman",
           "opponents": [
@@ -1461,9 +1717,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0940-bandon-trails-dave-bridgman",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:40",
           "partner": "Dave Bridgman",
           "opponents": [
@@ -1473,9 +1731,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0930-old-macdonald-dave-bridgman",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:30",
           "partner": "Dave Bridgman",
           "opponents": [
@@ -1485,9 +1745,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0840-bandon-dunes-dave-bridgman",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:40",
           "partner": "Dave Bridgman",
           "opponents": [
@@ -1496,16 +1758,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "jesse-long": {
       "name": "Jesse Long",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-libby-francke",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "August Sebastiani",
           "opponents": [
@@ -1515,9 +1781,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1000-bandon-dunes-ben-fowler",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:00",
           "partner": "August Sebastiani",
           "opponents": [
@@ -1527,9 +1795,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0910-bandon-trails-august-sebastiani",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:10",
           "partner": "August Sebastiani",
           "opponents": [
@@ -1539,9 +1809,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0950-old-macdonald-george-bevan",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:50",
           "partner": "August Sebastiani",
           "opponents": [
@@ -1551,9 +1823,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0800-pacific-dunes-mike-sangiocomo",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:00",
           "partner": "August Sebastiani",
           "opponents": [
@@ -1562,16 +1836,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "august-sebastiani": {
       "name": "August Sebastiani",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-libby-francke",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Jesse Long",
           "opponents": [
@@ -1581,9 +1859,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1000-bandon-dunes-ben-fowler",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:00",
           "partner": "Jesse Long",
           "opponents": [
@@ -1593,9 +1873,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0910-bandon-trails-august-sebastiani",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:10",
           "partner": "Jesse Long",
           "opponents": [
@@ -1605,9 +1887,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0950-old-macdonald-george-bevan",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:50",
           "partner": "Jesse Long",
           "opponents": [
@@ -1617,9 +1901,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0800-pacific-dunes-mike-sangiocomo",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:00",
           "partner": "Jesse Long",
           "opponents": [
@@ -1628,16 +1914,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "bobby-parsons": {
       "name": "Bobby Parsons",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-darrin-fossum",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Andy Tapper",
           "opponents": [
@@ -1647,9 +1937,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1010-pacific-dunes-joe-hardiman",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:10",
           "partner": "Andy Tapper",
           "opponents": [
@@ -1659,9 +1951,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0800-bandon-trails-bobby-parsons",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:00",
           "partner": "Andy Tapper",
           "opponents": [
@@ -1671,9 +1965,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0940-old-macdonald-bobby-parsons",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:40",
           "partner": "Andy Tapper",
           "opponents": [
@@ -1683,9 +1979,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0810-bandon-dunes-bobby-parsons",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:10",
           "partner": "Andy Tapper",
           "opponents": [
@@ -1694,16 +1992,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "andy-tapper": {
       "name": "Andy Tapper",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-darrin-fossum",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Bobby Parsons",
           "opponents": [
@@ -1713,9 +2015,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1010-pacific-dunes-joe-hardiman",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:10",
           "partner": "Bobby Parsons",
           "opponents": [
@@ -1725,9 +2029,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0800-bandon-trails-bobby-parsons",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:00",
           "partner": "Bobby Parsons",
           "opponents": [
@@ -1737,9 +2043,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0940-old-macdonald-bobby-parsons",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:40",
           "partner": "Bobby Parsons",
           "opponents": [
@@ -1749,9 +2057,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0810-bandon-dunes-bobby-parsons",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:10",
           "partner": "Bobby Parsons",
           "opponents": [
@@ -1760,16 +2070,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "erich-bradley": {
       "name": "Erich Bradley",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-monte-koch",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "John Capuzelo",
           "opponents": [
@@ -1779,9 +2093,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1020-pacific-dunes-dante-heitschmidt",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:20",
           "partner": "John Capuzelo",
           "opponents": [
@@ -1791,9 +2107,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0930-bandon-trails-erich-bradley",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:30",
           "partner": "John Capuzelo",
           "opponents": [
@@ -1803,9 +2121,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0900-old-macdonald-patrick-aguirre",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:00",
           "partner": "John Capuzelo",
           "opponents": [
@@ -1815,9 +2135,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0830-bandon-dunes-erich-bradley",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:30",
           "partner": "John Capuzelo",
           "opponents": [
@@ -1826,16 +2148,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "john-capuzelo": {
       "name": "John Capuzelo",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-monte-koch",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Erich Bradley",
           "opponents": [
@@ -1845,9 +2171,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1020-pacific-dunes-dante-heitschmidt",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:20",
           "partner": "Erich Bradley",
           "opponents": [
@@ -1857,9 +2185,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0930-bandon-trails-erich-bradley",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:30",
           "partner": "Erich Bradley",
           "opponents": [
@@ -1869,9 +2199,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0900-old-macdonald-patrick-aguirre",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:00",
           "partner": "Erich Bradley",
           "opponents": [
@@ -1881,9 +2213,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0830-bandon-dunes-erich-bradley",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:30",
           "partner": "Erich Bradley",
           "opponents": [
@@ -1892,16 +2226,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "mark-rickart": {
       "name": "Mark Rickart",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-mark-rickart",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Shane O'Malley",
           "opponents": [
@@ -1911,9 +2249,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1050-pacific-dunes-mason-koch",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:50",
           "partner": "Shane O'Malley",
           "opponents": [
@@ -1923,9 +2263,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0840-bandon-trails-joe-hardiman",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:40",
           "partner": "Shane O'Malley",
           "opponents": [
@@ -1935,9 +2277,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0830-old-macdonald-darrin-fossum",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:30",
           "partner": "Shane O'Malley",
           "opponents": [
@@ -1947,9 +2291,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0820-bandon-dunes-mark-rickart",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:20",
           "partner": "Shane O'Malley",
           "opponents": [
@@ -1958,16 +2304,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "shane-o-malley": {
       "name": "Shane O'Malley",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-mark-rickart",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Mark Rickart",
           "opponents": [
@@ -1977,9 +2327,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1050-pacific-dunes-mason-koch",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:50",
           "partner": "Mark Rickart",
           "opponents": [
@@ -1989,9 +2341,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0840-bandon-trails-joe-hardiman",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:40",
           "partner": "Mark Rickart",
           "opponents": [
@@ -2001,9 +2355,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0830-old-macdonald-darrin-fossum",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:30",
           "partner": "Mark Rickart",
           "opponents": [
@@ -2013,9 +2369,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0820-bandon-dunes-mark-rickart",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:20",
           "partner": "Mark Rickart",
           "opponents": [
@@ -2024,16 +2382,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "steve-lanning": {
       "name": "Steve Lanning",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-steve-lanning",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Garrett Lanning",
           "opponents": [
@@ -2043,9 +2405,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1010-bandon-dunes-jeremy-branconi",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:10",
           "partner": "Garrett Lanning",
           "opponents": [
@@ -2055,9 +2419,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0850-bandon-trails-steve-lanning",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:50",
           "partner": "Garrett Lanning",
           "opponents": [
@@ -2067,9 +2433,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0810-old-macdonald-joe-o-brien",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:10",
           "partner": "Garrett Lanning",
           "opponents": [
@@ -2079,9 +2447,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0820-pacific-dunes-kris-stromberg",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:20",
           "partner": "Garrett Lanning",
           "opponents": [
@@ -2090,16 +2460,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "garrett-lanning": {
       "name": "Garrett Lanning",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-steve-lanning",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Steve Lanning",
           "opponents": [
@@ -2109,9 +2483,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1010-bandon-dunes-jeremy-branconi",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:10",
           "partner": "Steve Lanning",
           "opponents": [
@@ -2121,9 +2497,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0850-bandon-trails-steve-lanning",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:50",
           "partner": "Steve Lanning",
           "opponents": [
@@ -2133,9 +2511,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0810-old-macdonald-joe-o-brien",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:10",
           "partner": "Steve Lanning",
           "opponents": [
@@ -2145,9 +2525,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0820-pacific-dunes-kris-stromberg",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:20",
           "partner": "Steve Lanning",
           "opponents": [
@@ -2156,16 +2538,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "richard-davison": {
       "name": "Richard Davison",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-richard-davison",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Steve Sangiocomo",
           "opponents": [
@@ -2175,9 +2561,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1040-bandon-dunes-paul-giusto",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:40",
           "partner": "Steve Sangiocomo",
           "opponents": [
@@ -2187,9 +2575,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0900-bandon-trails-george-bevan",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:00",
           "partner": "Steve Sangiocomo",
           "opponents": [
@@ -2199,9 +2589,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0930-old-macdonald-dave-bridgman",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:30",
           "partner": "Steve Sangiocomo",
           "opponents": [
@@ -2211,9 +2603,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0840-pacific-dunes-richard-davison",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:40",
           "partner": "Steve Sangiocomo",
           "opponents": [
@@ -2222,16 +2616,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "steve-sangiocomo": {
       "name": "Steve Sangiocomo",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-richard-davison",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Richard Davison",
           "opponents": [
@@ -2241,9 +2639,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1040-bandon-dunes-paul-giusto",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:40",
           "partner": "Richard Davison",
           "opponents": [
@@ -2253,9 +2653,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0900-bandon-trails-george-bevan",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:00",
           "partner": "Richard Davison",
           "opponents": [
@@ -2265,9 +2667,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0930-old-macdonald-dave-bridgman",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:30",
           "partner": "Richard Davison",
           "opponents": [
@@ -2277,9 +2681,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0840-pacific-dunes-richard-davison",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:40",
           "partner": "Richard Davison",
           "opponents": [
@@ -2288,16 +2694,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "mike-sangiocomo": {
       "name": "Mike Sangiocomo",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-dante-heitschmidt",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Brady Royer",
           "opponents": [
@@ -2307,9 +2717,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1050-bandon-dunes-mike-sangiocomo",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:50",
           "partner": "Brady Royer",
           "opponents": [
@@ -2319,9 +2731,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0830-bandon-trails-mike-sangiocomo",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:30",
           "partner": "Brady Royer",
           "opponents": [
@@ -2331,9 +2745,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0840-old-macdonald-brad-cox",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:40",
           "partner": "Brady Royer",
           "opponents": [
@@ -2343,9 +2759,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0800-pacific-dunes-mike-sangiocomo",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:00",
           "partner": "Brady Royer",
           "opponents": [
@@ -2354,16 +2772,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "brady-royer": {
       "name": "Brady Royer",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-dante-heitschmidt",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Mike Sangiocomo",
           "opponents": [
@@ -2373,9 +2795,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1050-bandon-dunes-mike-sangiocomo",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:50",
           "partner": "Mike Sangiocomo",
           "opponents": [
@@ -2385,9 +2809,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0830-bandon-trails-mike-sangiocomo",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:30",
           "partner": "Mike Sangiocomo",
           "opponents": [
@@ -2397,9 +2823,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0840-old-macdonald-brad-cox",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:40",
           "partner": "Mike Sangiocomo",
           "opponents": [
@@ -2409,9 +2837,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0800-pacific-dunes-mike-sangiocomo",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:00",
           "partner": "Mike Sangiocomo",
           "opponents": [
@@ -2420,16 +2850,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "don-shaw": {
       "name": "Don Shaw",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-don-shaw",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Ron Herschberger",
           "opponents": [
@@ -2439,9 +2873,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1040-pacific-dunes-don-shaw",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:40",
           "partner": "Joe O'Brien",
           "opponents": [
@@ -2451,9 +2887,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0940-bandon-trails-dave-bridgman",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:40",
           "partner": "Ron Herschberger",
           "opponents": [
@@ -2463,9 +2901,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0920-old-macdonald-don-shaw",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:20",
           "partner": "Joe Hardiman",
           "opponents": [
@@ -2475,9 +2915,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0830-bandon-dunes-erich-bradley",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:30",
           "partner": "Joe O'Brien",
           "opponents": [
@@ -2486,16 +2928,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "joe-hardiman": {
       "name": "Joe Hardiman",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-greg-elliott",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Joe O'Brien",
           "opponents": [
@@ -2505,9 +2951,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1010-pacific-dunes-joe-hardiman",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:10",
           "partner": "Ron Herschberger",
           "opponents": [
@@ -2517,9 +2965,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0840-bandon-trails-joe-hardiman",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:40",
           "partner": "Joe O'Brien",
           "opponents": [
@@ -2529,9 +2979,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0920-old-macdonald-don-shaw",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:20",
           "partner": "Don Shaw",
           "opponents": [
@@ -2541,9 +2993,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0800-bandon-dunes-patrick-aguirre",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:00",
           "partner": "Ron Herschberger",
           "opponents": [
@@ -2552,16 +3006,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "joe-o-brien": {
       "name": "Joe O'Brien",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-greg-elliott",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Joe Hardiman",
           "opponents": [
@@ -2571,9 +3029,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1040-pacific-dunes-don-shaw",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:40",
           "partner": "Don Shaw",
           "opponents": [
@@ -2583,9 +3043,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0840-bandon-trails-joe-hardiman",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:40",
           "partner": "Joe Hardiman",
           "opponents": [
@@ -2595,9 +3057,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0810-old-macdonald-joe-o-brien",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:10",
           "partner": "Ron Herschberger",
           "opponents": [
@@ -2607,9 +3071,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0830-bandon-dunes-erich-bradley",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:30",
           "partner": "Don Shaw",
           "opponents": [
@@ -2618,16 +3084,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "ron-herschberger": {
       "name": "Ron Herschberger",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-don-shaw",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Don Shaw",
           "opponents": [
@@ -2637,9 +3107,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1010-pacific-dunes-joe-hardiman",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:10",
           "partner": "Joe Hardiman",
           "opponents": [
@@ -2649,9 +3121,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0940-bandon-trails-dave-bridgman",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:40",
           "partner": "Don Shaw",
           "opponents": [
@@ -2661,9 +3135,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0810-old-macdonald-joe-o-brien",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:10",
           "partner": "Joe O'Brien",
           "opponents": [
@@ -2673,9 +3149,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0800-bandon-dunes-patrick-aguirre",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:00",
           "partner": "Joe Hardiman",
           "opponents": [
@@ -2684,16 +3162,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "dante-heitschmidt": {
       "name": "Dante Heitschmidt",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-dante-heitschmidt",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Aaron Wong",
           "opponents": [
@@ -2703,9 +3185,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1020-pacific-dunes-dante-heitschmidt",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:20",
           "partner": "Aaron Wong",
           "opponents": [
@@ -2715,9 +3199,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0820-bandon-trails-dante-heitschmidt",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:20",
           "partner": "Aaron Wong",
           "opponents": [
@@ -2727,9 +3213,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0940-old-macdonald-bobby-parsons",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:40",
           "partner": "Aaron Wong",
           "opponents": [
@@ -2739,9 +3227,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0850-bandon-dunes-mason-koch",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:50",
           "partner": "Aaron Wong",
           "opponents": [
@@ -2750,16 +3240,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "aaron-wong": {
       "name": "Aaron Wong",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-dante-heitschmidt",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Dante Heitschmidt",
           "opponents": [
@@ -2769,9 +3263,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1020-pacific-dunes-dante-heitschmidt",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:20",
           "partner": "Dante Heitschmidt",
           "opponents": [
@@ -2781,9 +3277,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0820-bandon-trails-dante-heitschmidt",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "08:20",
           "partner": "Dante Heitschmidt",
           "opponents": [
@@ -2793,9 +3291,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0940-old-macdonald-bobby-parsons",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:40",
           "partner": "Dante Heitschmidt",
           "opponents": [
@@ -2805,9 +3305,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0850-bandon-dunes-mason-koch",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:50",
           "partner": "Dante Heitschmidt",
           "opponents": [
@@ -2816,16 +3318,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "max-franks": {
       "name": "Max Franks",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-steve-lanning",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Grant Halloran",
           "opponents": [
@@ -2835,9 +3341,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1030-bandon-dunes-max-franks",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:30",
           "partner": "Grant Halloran",
           "opponents": [
@@ -2847,9 +3355,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0910-bandon-trails-august-sebastiani",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:10",
           "partner": "Grant Halloran",
           "opponents": [
@@ -2859,9 +3369,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0920-old-macdonald-don-shaw",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:20",
           "partner": "Grant Halloran",
           "opponents": [
@@ -2871,9 +3383,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0830-pacific-dunes-jeremy-branconi",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:30",
           "partner": "Grant Halloran",
           "opponents": [
@@ -2882,16 +3396,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "grant-halloran": {
       "name": "Grant Halloran",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-steve-lanning",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Max Franks",
           "opponents": [
@@ -2901,9 +3419,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1030-bandon-dunes-max-franks",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:30",
           "partner": "Max Franks",
           "opponents": [
@@ -2913,9 +3433,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0910-bandon-trails-august-sebastiani",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:10",
           "partner": "Max Franks",
           "opponents": [
@@ -2925,9 +3447,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0920-old-macdonald-don-shaw",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:20",
           "partner": "Max Franks",
           "opponents": [
@@ -2937,9 +3461,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0830-pacific-dunes-jeremy-branconi",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:30",
           "partner": "Max Franks",
           "opponents": [
@@ -2948,16 +3474,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "mickey-breen": {
       "name": "Mickey Breen",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-patrick-aguirre",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Paul Giusto",
           "opponents": [
@@ -2967,9 +3497,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1040-bandon-dunes-paul-giusto",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:40",
           "partner": "Paul Giusto",
           "opponents": [
@@ -2979,9 +3511,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0950-bandon-trails-monte-koch",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:50",
           "partner": "Paul Giusto",
           "opponents": [
@@ -2991,9 +3525,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0820-old-macdonald-paul-giusto",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:20",
           "partner": "Paul Giusto",
           "opponents": [
@@ -3003,9 +3539,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0810-pacific-dunes-paul-giusto",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:10",
           "partner": "Paul Giusto",
           "opponents": [
@@ -3014,16 +3552,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "paul-giusto": {
       "name": "Paul Giusto",
       "preserve": false,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-patrick-aguirre",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Mickey Breen",
           "opponents": [
@@ -3033,9 +3575,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1040-bandon-dunes-paul-giusto",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "10:40",
           "partner": "Mickey Breen",
           "opponents": [
@@ -3045,9 +3589,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0950-bandon-trails-monte-koch",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:50",
           "partner": "Mickey Breen",
           "opponents": [
@@ -3057,9 +3603,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-13-0820-old-macdonald-paul-giusto",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "08:20",
           "partner": "Mickey Breen",
           "opponents": [
@@ -3069,9 +3617,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0810-pacific-dunes-paul-giusto",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "08:10",
           "partner": "Mickey Breen",
           "opponents": [
@@ -3080,16 +3630,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "george-bevan": {
       "name": "George Bevan",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-brad-herron",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "Joe Bevan",
           "opponents": [
@@ -3099,9 +3653,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1000-pacific-dunes-george-bevan",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:00",
           "partner": "Joe Bevan",
           "opponents": [
@@ -3111,9 +3667,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0900-bandon-trails-george-bevan",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:00",
           "partner": "Joe Bevan",
           "opponents": [
@@ -3123,9 +3681,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0950-old-macdonald-george-bevan",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:50",
           "partner": "Joe Bevan",
           "opponents": [
@@ -3135,9 +3695,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0810-bandon-dunes-bobby-parsons",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:10",
           "partner": "Joe Bevan",
           "opponents": [
@@ -3146,16 +3708,20 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     },
     "joe-bevan": {
       "name": "Joe Bevan",
       "preserve": true,
       "rounds": [
         {
+          "id": "2027-01-10-1300-shortys-brad-herron",
           "day": "Sun",
           "date": "2027-01-10",
           "course": "Shorty's",
+          "courseSlug": "shortys",
           "teeTime": "13:00",
           "partner": "George Bevan",
           "opponents": [
@@ -3165,9 +3731,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-11-1000-pacific-dunes-george-bevan",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
           "teeTime": "10:00",
           "partner": "George Bevan",
           "opponents": [
@@ -3177,9 +3745,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-12-0900-bandon-trails-george-bevan",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
           "teeTime": "09:00",
           "partner": "George Bevan",
           "opponents": [
@@ -3189,9 +3759,11 @@
           "preserve": true
         },
         {
+          "id": "2027-01-13-0950-old-macdonald-george-bevan",
           "day": "Wed",
           "date": "2027-01-13",
           "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
           "teeTime": "09:50",
           "partner": "George Bevan",
           "opponents": [
@@ -3201,9 +3773,11 @@
           "preserve": false
         },
         {
+          "id": "2027-01-14-0810-bandon-dunes-bobby-parsons",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
           "teeTime": "08:10",
           "partner": "George Bevan",
           "opponents": [
@@ -3212,7 +3786,9 @@
           ],
           "preserve": false
         }
-      ]
+      ],
+      "bets": [],
+      "balance": null
     }
   }
 }
