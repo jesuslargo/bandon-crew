@@ -156,7 +156,9 @@
       fetch('../data.json')
         .then((response) => response.json())
         .then((feed) => {
-          const players = Object.entries(feed.players).sort((a, b) => a[1].name.localeCompare(b[1].name))
+          const players = Object.entries(feed.players)
+            .filter(([slug]) => slug !== 'mike-sangiocomo' && slug !== 'steve-sangiocomo')
+            .sort((a, b) => a[1].name.localeCompare(b[1].name))
           who.innerHTML = players.map(([slug, player]) => {
             const selected = slug === 'jesse-long' ? ' selected' : ''
             return '<option value="' + slug + '"' + selected + '>' + player.name + '</option>'

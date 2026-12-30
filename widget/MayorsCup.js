@@ -68,7 +68,8 @@ function liftGradient() {
 function parseParameter() {
   const raw = args.widgetParameter ? String(args.widgetParameter).trim().toLowerCase() : ''
   const parts = raw.split(':')
-  const slug = parts[0] || 'jesse-long'
+  const aliases = { 'mike-sangiocomo': 'mike-sangiacomo', 'steve-sangiocomo': 'steve-sangiacomo' }
+  const slug = aliases[parts[0]] || parts[0] || 'jesse-long'
   const card = parts[1] || 'next'
   return { slug: slug, card: card }
 }

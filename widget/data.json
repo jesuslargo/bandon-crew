@@ -491,7 +491,7 @@
           "teeTime": "08:40",
           "partner": "Stan Mikalonis",
           "opponents": [
-            "Mike Sangiocomo",
+            "Mike Sangiacomo",
             "Brady Royer"
           ],
           "preserve": false
@@ -569,7 +569,7 @@
           "teeTime": "08:40",
           "partner": "Brad Cox",
           "opponents": [
-            "Mike Sangiocomo",
+            "Mike Sangiacomo",
             "Brady Royer"
           ],
           "preserve": false
@@ -684,7 +684,7 @@
           "partner": "Caitlyn Doyle",
           "opponents": [
             "Richard Davison",
-            "Steve Sangiocomo"
+            "Steve Sangiacomo"
           ],
           "preserve": false
         },
@@ -762,7 +762,7 @@
           "partner": "Mason Koch",
           "opponents": [
             "Richard Davison",
-            "Steve Sangiocomo"
+            "Steve Sangiacomo"
           ],
           "preserve": false
         },
@@ -845,7 +845,7 @@
           "preserve": false
         },
         {
-          "id": "2027-01-11-1050-bandon-dunes-mike-sangiocomo",
+          "id": "2027-01-11-1050-bandon-dunes-mike-sangiacomo",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
@@ -853,7 +853,7 @@
           "teeTime": "10:50",
           "partner": "Andrew Huntsman",
           "opponents": [
-            "Mike Sangiocomo",
+            "Mike Sangiacomo",
             "Brady Royer"
           ],
           "preserve": false
@@ -923,7 +923,7 @@
           "preserve": false
         },
         {
-          "id": "2027-01-11-1050-bandon-dunes-mike-sangiocomo",
+          "id": "2027-01-11-1050-bandon-dunes-mike-sangiacomo",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
@@ -931,7 +931,7 @@
           "teeTime": "10:50",
           "partner": "Libby Francke",
           "opponents": [
-            "Mike Sangiocomo",
+            "Mike Sangiacomo",
             "Brady Royer"
           ],
           "preserve": false
@@ -1015,7 +1015,7 @@
           "preserve": false
         },
         {
-          "id": "2027-01-12-0830-bandon-trails-mike-sangiocomo",
+          "id": "2027-01-12-0830-bandon-trails-mike-sangiacomo",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
@@ -1023,7 +1023,7 @@
           "teeTime": "08:30",
           "partner": "Darrin Fossum",
           "opponents": [
-            "Mike Sangiocomo",
+            "Mike Sangiacomo",
             "Brady Royer"
           ],
           "preserve": true
@@ -1052,7 +1052,7 @@
           "partner": "Darrin Fossum",
           "opponents": [
             "Richard Davison",
-            "Steve Sangiocomo"
+            "Steve Sangiacomo"
           ],
           "preserve": false
         }
@@ -1093,7 +1093,7 @@
           "preserve": false
         },
         {
-          "id": "2027-01-12-0830-bandon-trails-mike-sangiocomo",
+          "id": "2027-01-12-0830-bandon-trails-mike-sangiacomo",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
@@ -1101,7 +1101,7 @@
           "teeTime": "08:30",
           "partner": "Todd Kubo",
           "opponents": [
-            "Mike Sangiocomo",
+            "Mike Sangiacomo",
             "Brady Royer"
           ],
           "preserve": false
@@ -1130,7 +1130,7 @@
           "partner": "Todd Kubo",
           "opponents": [
             "Richard Davison",
-            "Steve Sangiocomo"
+            "Steve Sangiacomo"
           ],
           "preserve": false
         }
@@ -1662,7 +1662,7 @@
           "partner": "Dave Bridgman Sr",
           "opponents": [
             "Richard Davison",
-            "Steve Sangiocomo"
+            "Steve Sangiacomo"
           ],
           "preserve": false
         },
@@ -1740,7 +1740,7 @@
           "partner": "Dave Bridgman",
           "opponents": [
             "Richard Davison",
-            "Steve Sangiocomo"
+            "Steve Sangiacomo"
           ],
           "preserve": false
         },
@@ -1823,7 +1823,7 @@
           "preserve": false
         },
         {
-          "id": "2027-01-14-0800-pacific-dunes-mike-sangiocomo",
+          "id": "2027-01-14-0800-pacific-dunes-mike-sangiacomo",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
@@ -1831,7 +1831,7 @@
           "teeTime": "08:00",
           "partner": "August Sebastiani",
           "opponents": [
-            "Mike Sangiocomo",
+            "Mike Sangiacomo",
             "Brady Royer"
           ],
           "preserve": false
@@ -1901,7 +1901,7 @@
           "preserve": false
         },
         {
-          "id": "2027-01-14-0800-pacific-dunes-mike-sangiocomo",
+          "id": "2027-01-14-0800-pacific-dunes-mike-sangiacomo",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
@@ -1909,7 +1909,7 @@
           "teeTime": "08:00",
           "partner": "Jesse Long",
           "opponents": [
-            "Mike Sangiocomo",
+            "Mike Sangiacomo",
             "Brady Royer"
           ],
           "preserve": false
@@ -2553,7 +2553,7 @@
           "course": "Shorty's",
           "courseSlug": "shortys",
           "teeTime": "13:00",
-          "partner": "Steve Sangiocomo",
+          "partner": "Steve Sangiacomo",
           "opponents": [
             "Mason Koch",
             "Caitlyn Doyle"
@@ -2567,7 +2567,7 @@
           "course": "Bandon Dunes",
           "courseSlug": "bandon-dunes",
           "teeTime": "10:40",
-          "partner": "Steve Sangiocomo",
+          "partner": "Steve Sangiacomo",
           "opponents": [
             "Paul Giusto",
             "Mickey Breen"
@@ -2581,7 +2581,7 @@
           "course": "Bandon Trails",
           "courseSlug": "bandon-trails",
           "teeTime": "09:00",
-          "partner": "Steve Sangiocomo",
+          "partner": "Steve Sangiacomo",
           "opponents": [
             "George Bevan",
             "Joe Bevan"
@@ -2595,7 +2595,7 @@
           "course": "Old Macdonald",
           "courseSlug": "old-macdonald",
           "teeTime": "09:30",
-          "partner": "Steve Sangiocomo",
+          "partner": "Steve Sangiacomo",
           "opponents": [
             "Dave Bridgman",
             "Dave Bridgman Sr"
@@ -2609,7 +2609,7 @@
           "course": "Pacific Dunes",
           "courseSlug": "pacific-dunes",
           "teeTime": "08:40",
-          "partner": "Steve Sangiocomo",
+          "partner": "Steve Sangiacomo",
           "opponents": [
             "Darrin Fossum",
             "Todd Kubo"
@@ -2620,8 +2620,8 @@
       "bets": [],
       "balance": null
     },
-    "steve-sangiocomo": {
-      "name": "Steve Sangiocomo",
+    "steve-sangiacomo": {
+      "name": "Steve Sangiacomo",
       "preserve": true,
       "rounds": [
         {
@@ -2698,8 +2698,8 @@
       "bets": [],
       "balance": null
     },
-    "mike-sangiocomo": {
-      "name": "Mike Sangiocomo",
+    "mike-sangiacomo": {
+      "name": "Mike Sangiacomo",
       "preserve": true,
       "rounds": [
         {
@@ -2717,7 +2717,7 @@
           "preserve": false
         },
         {
-          "id": "2027-01-11-1050-bandon-dunes-mike-sangiocomo",
+          "id": "2027-01-11-1050-bandon-dunes-mike-sangiacomo",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
@@ -2731,7 +2731,7 @@
           "preserve": false
         },
         {
-          "id": "2027-01-12-0830-bandon-trails-mike-sangiocomo",
+          "id": "2027-01-12-0830-bandon-trails-mike-sangiacomo",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
@@ -2759,7 +2759,7 @@
           "preserve": false
         },
         {
-          "id": "2027-01-14-0800-pacific-dunes-mike-sangiocomo",
+          "id": "2027-01-14-0800-pacific-dunes-mike-sangiacomo",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
@@ -2787,7 +2787,7 @@
           "course": "Shorty's",
           "courseSlug": "shortys",
           "teeTime": "13:00",
-          "partner": "Mike Sangiocomo",
+          "partner": "Mike Sangiacomo",
           "opponents": [
             "Dante Heitschmidt",
             "Aaron Wong"
@@ -2795,13 +2795,13 @@
           "preserve": false
         },
         {
-          "id": "2027-01-11-1050-bandon-dunes-mike-sangiocomo",
+          "id": "2027-01-11-1050-bandon-dunes-mike-sangiacomo",
           "day": "Mon",
           "date": "2027-01-11",
           "course": "Bandon Dunes",
           "courseSlug": "bandon-dunes",
           "teeTime": "10:50",
-          "partner": "Mike Sangiocomo",
+          "partner": "Mike Sangiacomo",
           "opponents": [
             "Andrew Huntsman",
             "Libby Francke"
@@ -2809,13 +2809,13 @@
           "preserve": false
         },
         {
-          "id": "2027-01-12-0830-bandon-trails-mike-sangiocomo",
+          "id": "2027-01-12-0830-bandon-trails-mike-sangiacomo",
           "day": "Tue",
           "date": "2027-01-12",
           "course": "Bandon Trails",
           "courseSlug": "bandon-trails",
           "teeTime": "08:30",
-          "partner": "Mike Sangiocomo",
+          "partner": "Mike Sangiacomo",
           "opponents": [
             "Darrin Fossum",
             "Todd Kubo"
@@ -2829,7 +2829,7 @@
           "course": "Old Macdonald",
           "courseSlug": "old-macdonald",
           "teeTime": "08:40",
-          "partner": "Mike Sangiocomo",
+          "partner": "Mike Sangiacomo",
           "opponents": [
             "Brad Cox",
             "Stan Mikalonis"
@@ -2837,13 +2837,13 @@
           "preserve": false
         },
         {
-          "id": "2027-01-14-0800-pacific-dunes-mike-sangiocomo",
+          "id": "2027-01-14-0800-pacific-dunes-mike-sangiacomo",
           "day": "Thu",
           "date": "2027-01-14",
           "course": "Pacific Dunes",
           "courseSlug": "pacific-dunes",
           "teeTime": "08:00",
-          "partner": "Mike Sangiocomo",
+          "partner": "Mike Sangiacomo",
           "opponents": [
             "August Sebastiani",
             "Jesse Long"
@@ -3179,7 +3179,7 @@
           "teeTime": "13:00",
           "partner": "Aaron Wong",
           "opponents": [
-            "Mike Sangiocomo",
+            "Mike Sangiacomo",
             "Brady Royer"
           ],
           "preserve": false
@@ -3257,7 +3257,7 @@
           "teeTime": "13:00",
           "partner": "Dante Heitschmidt",
           "opponents": [
-            "Mike Sangiocomo",
+            "Mike Sangiacomo",
             "Brady Royer"
           ],
           "preserve": false
@@ -3506,7 +3506,7 @@
           "partner": "Paul Giusto",
           "opponents": [
             "Richard Davison",
-            "Steve Sangiocomo"
+            "Steve Sangiacomo"
           ],
           "preserve": false
         },
@@ -3584,7 +3584,7 @@
           "partner": "Mickey Breen",
           "opponents": [
             "Richard Davison",
-            "Steve Sangiocomo"
+            "Steve Sangiacomo"
           ],
           "preserve": false
         },
@@ -3676,7 +3676,7 @@
           "partner": "Joe Bevan",
           "opponents": [
             "Richard Davison",
-            "Steve Sangiocomo"
+            "Steve Sangiacomo"
           ],
           "preserve": true
         },
@@ -3754,7 +3754,7 @@
           "partner": "George Bevan",
           "opponents": [
             "Richard Davison",
-            "Steve Sangiocomo"
+            "Steve Sangiacomo"
           ],
           "preserve": true
         },
@@ -3783,6 +3783,162 @@
           "opponents": [
             "Bobby Parsons",
             "Andy Tapper"
+          ],
+          "preserve": false
+        }
+      ],
+      "bets": [],
+      "balance": null
+    },
+    "mike-sangiocomo": {
+      "name": "Mike Sangiacomo",
+      "preserve": true,
+      "rounds": [
+        {
+          "id": "2027-01-10-1300-shortys-dante-heitschmidt",
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "courseSlug": "shortys",
+          "teeTime": "13:00",
+          "partner": "Brady Royer",
+          "opponents": [
+            "Dante Heitschmidt",
+            "Aaron Wong"
+          ],
+          "preserve": false
+        },
+        {
+          "id": "2027-01-11-1050-bandon-dunes-mike-sangiacomo",
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
+          "teeTime": "10:50",
+          "partner": "Brady Royer",
+          "opponents": [
+            "Andrew Huntsman",
+            "Libby Francke"
+          ],
+          "preserve": false
+        },
+        {
+          "id": "2027-01-12-0830-bandon-trails-mike-sangiacomo",
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
+          "teeTime": "08:30",
+          "partner": "Brady Royer",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
+          ],
+          "preserve": true
+        },
+        {
+          "id": "2027-01-13-0840-old-macdonald-brad-cox",
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
+          "teeTime": "08:40",
+          "partner": "Brady Royer",
+          "opponents": [
+            "Brad Cox",
+            "Stan Mikalonis"
+          ],
+          "preserve": false
+        },
+        {
+          "id": "2027-01-14-0800-pacific-dunes-mike-sangiacomo",
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
+          "teeTime": "08:00",
+          "partner": "Brady Royer",
+          "opponents": [
+            "August Sebastiani",
+            "Jesse Long"
+          ],
+          "preserve": false
+        }
+      ],
+      "bets": [],
+      "balance": null
+    },
+    "steve-sangiocomo": {
+      "name": "Steve Sangiacomo",
+      "preserve": true,
+      "rounds": [
+        {
+          "id": "2027-01-10-1300-shortys-richard-davison",
+          "day": "Sun",
+          "date": "2027-01-10",
+          "course": "Shorty's",
+          "courseSlug": "shortys",
+          "teeTime": "13:00",
+          "partner": "Richard Davison",
+          "opponents": [
+            "Mason Koch",
+            "Caitlyn Doyle"
+          ],
+          "preserve": false
+        },
+        {
+          "id": "2027-01-11-1040-bandon-dunes-paul-giusto",
+          "day": "Mon",
+          "date": "2027-01-11",
+          "course": "Bandon Dunes",
+          "courseSlug": "bandon-dunes",
+          "teeTime": "10:40",
+          "partner": "Richard Davison",
+          "opponents": [
+            "Paul Giusto",
+            "Mickey Breen"
+          ],
+          "preserve": false
+        },
+        {
+          "id": "2027-01-12-0900-bandon-trails-george-bevan",
+          "day": "Tue",
+          "date": "2027-01-12",
+          "course": "Bandon Trails",
+          "courseSlug": "bandon-trails",
+          "teeTime": "09:00",
+          "partner": "Richard Davison",
+          "opponents": [
+            "George Bevan",
+            "Joe Bevan"
+          ],
+          "preserve": true
+        },
+        {
+          "id": "2027-01-13-0930-old-macdonald-dave-bridgman",
+          "day": "Wed",
+          "date": "2027-01-13",
+          "course": "Old Macdonald",
+          "courseSlug": "old-macdonald",
+          "teeTime": "09:30",
+          "partner": "Richard Davison",
+          "opponents": [
+            "Dave Bridgman",
+            "Dave Bridgman Sr"
+          ],
+          "preserve": false
+        },
+        {
+          "id": "2027-01-14-0840-pacific-dunes-richard-davison",
+          "day": "Thu",
+          "date": "2027-01-14",
+          "course": "Pacific Dunes",
+          "courseSlug": "pacific-dunes",
+          "teeTime": "08:40",
+          "partner": "Richard Davison",
+          "opponents": [
+            "Darrin Fossum",
+            "Todd Kubo"
           ],
           "preserve": false
         }
